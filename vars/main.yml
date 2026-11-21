@@ -2573,6 +2573,7 @@ php_pkg_bookworm:
   - php8.5-zmq
   - php8.5-zstd
   - php8.6
+  - php8.6-ast
   - php8.6-bcmath
   - php8.6-bz2
   - php8.6-cgi
@@ -3814,6 +3815,7 @@ php_pkg_trixie:
   - php8.5-zmq
   - php8.5-zstd
   - php8.6
+  - php8.6-ast
   - php8.6-bcmath
   - php8.6-bz2
   - php8.6-cgi
@@ -6233,6 +6235,7 @@ php_pkg_noble:
   - php8.5-zmq
   - php8.5-zstd
   - php8.6
+  - php8.6-ast
   - php8.6-bcmath
   - php8.6-bz2
   - php8.6-cgi
@@ -7415,6 +7418,7 @@ php_pkg_resolute:
   - php8.5-zip
   - php8.5-zstd
   - php8.6
+  - php8.6-ast
   - php8.6-bcmath
   - php8.6-bz2
   - php8.6-cgi
