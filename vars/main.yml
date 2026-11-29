@@ -178,6 +178,7 @@ php_mods_ver_present: "{{ php_modules | community.general.json_query('[?state==`
 # For example delete the lines and run:
 # bash ./sury-packages.sh >> main.yml
 
+
 # bullseye packages
 php_pkg_bullseye:
   - debsuryorg-archive-keyring
@@ -1479,7 +1480,12 @@ php_pkg_bookworm:
   - libmpdec++4
   - libmpdec4
   - libmpdec-doc
+  - libmustache6
   - libpcre16-3
+  - libpcre2-16-0
+  - libpcre2-32-0
+  - libpcre2-8-0
+  - libpcre2-posix3
   - libpcre3
   - libpcre32-3
   - libpcrecpp0v5
@@ -1497,6 +1503,7 @@ php_pkg_bookworm:
   - libphp8.5-embed
   - libphp8.6-embed
   - libphp-embed
+  - pcre2-utils
   - pcregrep
   - php
   - php5.6
@@ -2080,12 +2087,14 @@ php_pkg_bookworm:
   - php8.0-memcached
   - php8.0-mongodb
   - php8.0-msgpack
+  - php8.0-mustache
   - php8.0-mysql
   - php8.0-oauth
   - php8.0-odbc
   - php8.0-opcache
   - php8.0-opentelemetry
   - php8.0-pcov
+  - php8.0-pdo-sqlsrv
   - php8.0-pgsql
   - php8.0-phalcon
   - php8.0-phalcon5
@@ -2170,6 +2179,7 @@ php_pkg_bookworm:
   - php8.1-memcached
   - php8.1-mongodb
   - php8.1-msgpack
+  - php8.1-mustache
   - php8.1-mysql
   - php8.1-oauth
   - php8.1-odbc
@@ -2197,6 +2207,7 @@ php_pkg_bookworm:
   - php8.1-soap
   - php8.1-solr
   - php8.1-sqlite3
+  - php8.1-sqlsrv
   - php8.1-ssh2
   - php8.1-stomp
   - php8.1-swoole
@@ -2230,6 +2241,7 @@ php_pkg_bookworm:
   - php8.2-curl
   - php8.2-dba
   - php8.2-decimal
+  - php8.2-deepclone
   - php8.2-dio
   - php8.2-ds
   - php8.2-enchant
@@ -2260,7 +2272,10 @@ php_pkg_bookworm:
   - php8.2-memcached
   - php8.2-mongodb
   - php8.2-msgpack
+  - php8.2-mustache
   - php8.2-mysql
+  - php8.2-mysqlnd-ed25519
+  - php8.2-mysqlnd-parsec
   - php8.2-oauth
   - php8.2-odbc
   - php8.2-opcache
@@ -2271,6 +2286,7 @@ php_pkg_bookworm:
   - php8.2-phalcon
   - php8.2-phalcon5
   - php8.2-phpdbg
+  - php8.2-phpser
   - php8.2-pinba
   - php8.2-pq
   - php8.2-propro
@@ -2288,6 +2304,7 @@ php_pkg_bookworm:
   - php8.2-soap
   - php8.2-solr
   - php8.2-sqlite3
+  - php8.2-sqlsrv
   - php8.2-ssh2
   - php8.2-stomp
   - php8.2-swoole
@@ -2321,6 +2338,7 @@ php_pkg_bookworm:
   - php8.3-curl
   - php8.3-dba
   - php8.3-decimal
+  - php8.3-deepclone
   - php8.3-dio
   - php8.3-ds
   - php8.3-enchant
@@ -2351,17 +2369,22 @@ php_pkg_bookworm:
   - php8.3-memcached
   - php8.3-mongodb
   - php8.3-msgpack
+  - php8.3-mustache
   - php8.3-mysql
+  - php8.3-mysqlnd-ed25519
+  - php8.3-mysqlnd-parsec
   - php8.3-oauth
   - php8.3-odbc
   - php8.3-opcache
   - php8.3-openswoole
   - php8.3-opentelemetry
   - php8.3-pcov
+  - php8.3-pdo-sqlsrv
   - php8.3-pgsql
   - php8.3-phalcon
   - php8.3-phalcon5
   - php8.3-phpdbg
+  - php8.3-phpser
   - php8.3-pinba
   - php8.3-pq
   - php8.3-protobuf
@@ -2378,6 +2401,7 @@ php_pkg_bookworm:
   - php8.3-soap
   - php8.3-solr
   - php8.3-sqlite3
+  - php8.3-sqlsrv
   - php8.3-ssh2
   - php8.3-stomp
   - php8.3-swoole
@@ -2410,6 +2434,7 @@ php_pkg_bookworm:
   - php8.4-curl
   - php8.4-dba
   - php8.4-decimal
+  - php8.4-deepclone
   - php8.4-dio
   - php8.4-ds
   - php8.4-enchant
@@ -2429,6 +2454,7 @@ php_pkg_bookworm:
   - php8.4-interbase
   - php8.4-intl
   - php8.4-ldap
+  - php8.4-libvirt-php
   - php8.4-litespeed
   - php8.4-lz4
   - php8.4-mailparse
@@ -2439,17 +2465,22 @@ php_pkg_bookworm:
   - php8.4-memcached
   - php8.4-mongodb
   - php8.4-msgpack
+  - php8.4-mustache
   - php8.4-mysql
+  - php8.4-mysqlnd-ed25519
+  - php8.4-mysqlnd-parsec
   - php8.4-oauth
   - php8.4-odbc
   - php8.4-opcache
   - php8.4-openswoole
   - php8.4-opentelemetry
   - php8.4-pcov
+  - php8.4-pdo-sqlsrv
   - php8.4-pgsql
   - php8.4-phalcon
   - php8.4-phalcon5
   - php8.4-phpdbg
+  - php8.4-phpser
   - php8.4-pinba
   - php8.4-pq
   - php8.4-protobuf
@@ -2466,6 +2497,7 @@ php_pkg_bookworm:
   - php8.4-soap
   - php8.4-solr
   - php8.4-sqlite3
+  - php8.4-sqlsrv
   - php8.4-ssh2
   - php8.4-stomp
   - php8.4-swoole
@@ -2498,6 +2530,7 @@ php_pkg_bookworm:
   - php8.5-curl
   - php8.5-dba
   - php8.5-decimal
+  - php8.5-deepclone
   - php8.5-dio
   - php8.5-ds
   - php8.5-enchant
@@ -2517,6 +2550,7 @@ php_pkg_bookworm:
   - php8.5-interbase
   - php8.5-intl
   - php8.5-ldap
+  - php8.5-libvirt-php
   - php8.5-litespeed
   - php8.5-lz4
   - php8.5-mailparse
@@ -2527,15 +2561,20 @@ php_pkg_bookworm:
   - php8.5-memcached
   - php8.5-mongodb
   - php8.5-msgpack
+  - php8.5-mustache
   - php8.5-mysql
+  - php8.5-mysqlnd-ed25519
+  - php8.5-mysqlnd-parsec
   - php8.5-oauth
   - php8.5-odbc
   - php8.5-openswoole
   - php8.5-opentelemetry
   - php8.5-pcov
+  - php8.5-pdo-sqlsrv
   - php8.5-pgsql
   - php8.5-phalcon5
   - php8.5-phpdbg
+  - php8.5-phpser
   - php8.5-pinba
   - php8.5-pq
   - php8.5-protobuf
@@ -2552,6 +2591,7 @@ php_pkg_bookworm:
   - php8.5-soap
   - php8.5-solr
   - php8.5-sqlite3
+  - php8.5-sqlsrv
   - php8.5-ssh2
   - php8.5-stomp
   - php8.5-swoole
@@ -2573,6 +2613,8 @@ php_pkg_bookworm:
   - php8.5-zmq
   - php8.5-zstd
   - php8.6
+  - php8.6-amqp
+  - php8.6-apcu
   - php8.6-ast
   - php8.6-bcmath
   - php8.6-bz2
@@ -2581,28 +2623,87 @@ php_pkg_bookworm:
   - php8.6-common
   - php8.6-curl
   - php8.6-dba
+  - php8.6-decimal
+  - php8.6-deepclone
+  - php8.6-dio
+  - php8.6-ds
   - php8.6-enchant
+  - php8.6-excimer
   - php8.6-fpm
   - php8.6-gd
+  - php8.6-gearman
+  - php8.6-gmagick
   - php8.6-gmp
+  - php8.6-gnupg
+  - php8.6-grpc
+  - php8.6-http
+  - php8.6-igbinary
+  - php8.6-imagick
+  - php8.6-imap
+  - php8.6-inotify
   - php8.6-interbase
   - php8.6-intl
   - php8.6-ldap
+  - php8.6-libvirt-php
   - php8.6-litespeed
+  - php8.6-lz4
+  - php8.6-mailparse
+  - php8.6-maxminddb
   - php8.6-mbstring
+  - php8.6-mcrypt
+  - php8.6-memcache
+  - php8.6-memcached
+  - php8.6-mongodb
+  - php8.6-msgpack
+  - php8.6-mustache
   - php8.6-mysql
+  - php8.6-mysqlnd-ed25519
+  - php8.6-mysqlnd-parsec
+  - php8.6-oauth
   - php8.6-odbc
+  - php8.6-openswoole
+  - php8.6-opentelemetry
+  - php8.6-pcov
+  - php8.6-pdo-sqlsrv
   - php8.6-pgsql
+  - php8.6-phalcon5
   - php8.6-phpdbg
+  - php8.6-phpser
+  - php8.6-pinba
+  - php8.6-pq
+  - php8.6-protobuf
+  - php8.6-ps
+  - php8.6-pspell
+  - php8.6-psr
+  - php8.6-raphf
+  - php8.6-rdkafka
   - php8.6-readline
+  - php8.6-redis
+  - php8.6-rrd
+  - php8.6-smbclient
   - php8.6-snmp
   - php8.6-soap
   - php8.6-sqlite3
+  - php8.6-sqlsrv
+  - php8.6-ssh2
+  - php8.6-stomp
   - php8.6-sybase
   - php8.6-tidy
+  - php8.6-uopz
+  - php8.6-uploadprogress
+  - php8.6-uuid
+  - php8.6-vips
+  - php8.6-xdebug
+  - php8.6-xhprof
+  - php8.6-xlswriter
   - php8.6-xml
+  - php8.6-xmlrpc
   - php8.6-xsl
+  - php8.6-yac
+  - php8.6-yaml
   - php8.6-zip
+  - php8.6-zmq
+  - php8.6-zstd
   - php-amqp
   - php-apcu
   - php-apcu-bc
@@ -2613,7 +2714,9 @@ php_pkg_bookworm:
   - php-cli
   - php-common
   - php-curl
+  - php-dba
   - php-decimal
+  - php-deepclone
   - php-dio
   - php-ds
   - php-enchant
@@ -2648,13 +2751,17 @@ php_pkg_bookworm:
   - php-mongo
   - php-mongodb
   - php-msgpack
+  - php-mustache
   - php-mysql
+  - php-mysqlnd-ed25519
   - php-mysqlnd-ms
+  - php-mysqlnd-parsec
   - php-oauth
   - php-odbc
   - php-openswoole
   - php-opentelemetry
   - php-pcov
+  - php-pdo-sqlsrv
   - php-pear
   - php-pgsql
   - php-phalcon
@@ -2662,6 +2769,7 @@ php_pkg_bookworm:
   - php-phalcon4
   - php-phalcon5
   - php-phpdbg
+  - php-phpser
   - php-pinba
   - php-pq
   - php-propro
@@ -2681,6 +2789,7 @@ php_pkg_bookworm:
   - php-sodium
   - php-solr
   - php-sqlite3
+  - php-sqlsrv
   - php-ssh2
   - php-stomp
   - php-swoole
@@ -2728,7 +2837,12 @@ php_pkg_trixie:
   - libmpdec++4
   - libmpdec4
   - libmpdec-doc
+  - libmustache6
   - libpcre16-3
+  - libpcre2-16-0
+  - libpcre2-32-0
+  - libpcre2-8-0
+  - libpcre2-posix3
   - libpcre3
   - libpcre32-3
   - libpcrecpp0v5
@@ -2747,6 +2861,7 @@ php_pkg_trixie:
   - libphp8.6-embed
   - libphp-embed
   - mlock
+  - pcre2-utils
   - pcregrep
   - php
   - php5.6
@@ -3326,12 +3441,14 @@ php_pkg_trixie:
   - php8.0-memcached
   - php8.0-mongodb
   - php8.0-msgpack
+  - php8.0-mustache
   - php8.0-mysql
   - php8.0-oauth
   - php8.0-odbc
   - php8.0-opcache
   - php8.0-opentelemetry
   - php8.0-pcov
+  - php8.0-pdo-sqlsrv
   - php8.0-pgsql
   - php8.0-phalcon
   - php8.0-phalcon5
@@ -3414,6 +3531,7 @@ php_pkg_trixie:
   - php8.1-memcached
   - php8.1-mongodb
   - php8.1-msgpack
+  - php8.1-mustache
   - php8.1-mysql
   - php8.1-oauth
   - php8.1-odbc
@@ -3440,6 +3558,7 @@ php_pkg_trixie:
   - php8.1-soap
   - php8.1-solr
   - php8.1-sqlite3
+  - php8.1-sqlsrv
   - php8.1-ssh2
   - php8.1-stomp
   - php8.1-swoole
@@ -3473,6 +3592,7 @@ php_pkg_trixie:
   - php8.2-curl
   - php8.2-dba
   - php8.2-decimal
+  - php8.2-deepclone
   - php8.2-dio
   - php8.2-ds
   - php8.2-enchant
@@ -3503,7 +3623,10 @@ php_pkg_trixie:
   - php8.2-memcached
   - php8.2-mongodb
   - php8.2-msgpack
+  - php8.2-mustache
   - php8.2-mysql
+  - php8.2-mysqlnd-ed25519
+  - php8.2-mysqlnd-parsec
   - php8.2-oauth
   - php8.2-odbc
   - php8.2-opcache
@@ -3514,6 +3637,8 @@ php_pkg_trixie:
   - php8.2-phalcon
   - php8.2-phalcon5
   - php8.2-phpdbg
+  - php8.2-phpser
+  - php8.2-pinba
   - php8.2-pq
   - php8.2-protobuf
   - php8.2-ps
@@ -3529,6 +3654,7 @@ php_pkg_trixie:
   - php8.2-soap
   - php8.2-solr
   - php8.2-sqlite3
+  - php8.2-sqlsrv
   - php8.2-ssh2
   - php8.2-stomp
   - php8.2-swoole
@@ -3562,6 +3688,7 @@ php_pkg_trixie:
   - php8.3-curl
   - php8.3-dba
   - php8.3-decimal
+  - php8.3-deepclone
   - php8.3-dio
   - php8.3-ds
   - php8.3-enchant
@@ -3592,17 +3719,22 @@ php_pkg_trixie:
   - php8.3-memcached
   - php8.3-mongodb
   - php8.3-msgpack
+  - php8.3-mustache
   - php8.3-mysql
+  - php8.3-mysqlnd-ed25519
+  - php8.3-mysqlnd-parsec
   - php8.3-oauth
   - php8.3-odbc
   - php8.3-opcache
   - php8.3-openswoole
   - php8.3-opentelemetry
   - php8.3-pcov
+  - php8.3-pdo-sqlsrv
   - php8.3-pgsql
   - php8.3-phalcon
   - php8.3-phalcon5
   - php8.3-phpdbg
+  - php8.3-phpser
   - php8.3-pinba
   - php8.3-pq
   - php8.3-protobuf
@@ -3619,6 +3751,7 @@ php_pkg_trixie:
   - php8.3-soap
   - php8.3-solr
   - php8.3-sqlite3
+  - php8.3-sqlsrv
   - php8.3-ssh2
   - php8.3-stomp
   - php8.3-swoole
@@ -3651,6 +3784,7 @@ php_pkg_trixie:
   - php8.4-curl
   - php8.4-dba
   - php8.4-decimal
+  - php8.4-deepclone
   - php8.4-dio
   - php8.4-ds
   - php8.4-enchant
@@ -3681,17 +3815,22 @@ php_pkg_trixie:
   - php8.4-memcached
   - php8.4-mongodb
   - php8.4-msgpack
+  - php8.4-mustache
   - php8.4-mysql
+  - php8.4-mysqlnd-ed25519
+  - php8.4-mysqlnd-parsec
   - php8.4-oauth
   - php8.4-odbc
   - php8.4-opcache
   - php8.4-openswoole
   - php8.4-opentelemetry
   - php8.4-pcov
+  - php8.4-pdo-sqlsrv
   - php8.4-pgsql
   - php8.4-phalcon
   - php8.4-phalcon5
   - php8.4-phpdbg
+  - php8.4-phpser
   - php8.4-pinba
   - php8.4-pq
   - php8.4-protobuf
@@ -3708,6 +3847,7 @@ php_pkg_trixie:
   - php8.4-soap
   - php8.4-solr
   - php8.4-sqlite3
+  - php8.4-sqlsrv
   - php8.4-ssh2
   - php8.4-stomp
   - php8.4-swoole
@@ -3740,6 +3880,7 @@ php_pkg_trixie:
   - php8.5-curl
   - php8.5-dba
   - php8.5-decimal
+  - php8.5-deepclone
   - php8.5-dio
   - php8.5-ds
   - php8.5-enchant
@@ -3770,15 +3911,20 @@ php_pkg_trixie:
   - php8.5-memcached
   - php8.5-mongodb
   - php8.5-msgpack
+  - php8.5-mustache
   - php8.5-mysql
+  - php8.5-mysqlnd-ed25519
+  - php8.5-mysqlnd-parsec
   - php8.5-oauth
   - php8.5-odbc
   - php8.5-openswoole
   - php8.5-opentelemetry
   - php8.5-pcov
+  - php8.5-pdo-sqlsrv
   - php8.5-pgsql
   - php8.5-phalcon5
   - php8.5-phpdbg
+  - php8.5-phpser
   - php8.5-pinba
   - php8.5-pq
   - php8.5-protobuf
@@ -3795,11 +3941,13 @@ php_pkg_trixie:
   - php8.5-soap
   - php8.5-solr
   - php8.5-sqlite3
+  - php8.5-sqlsrv
   - php8.5-ssh2
   - php8.5-stomp
   - php8.5-swoole
   - php8.5-sybase
   - php8.5-tidy
+  - php8.5-uopz
   - php8.5-uploadprogress
   - php8.5-uuid
   - php8.5-vips
@@ -3815,6 +3963,8 @@ php_pkg_trixie:
   - php8.5-zmq
   - php8.5-zstd
   - php8.6
+  - php8.6-amqp
+  - php8.6-apcu
   - php8.6-ast
   - php8.6-bcmath
   - php8.6-bz2
@@ -3823,28 +3973,87 @@ php_pkg_trixie:
   - php8.6-common
   - php8.6-curl
   - php8.6-dba
+  - php8.6-decimal
+  - php8.6-deepclone
+  - php8.6-dio
+  - php8.6-ds
   - php8.6-enchant
+  - php8.6-excimer
   - php8.6-fpm
   - php8.6-gd
+  - php8.6-gearman
+  - php8.6-gmagick
   - php8.6-gmp
+  - php8.6-gnupg
+  - php8.6-grpc
+  - php8.6-http
+  - php8.6-igbinary
+  - php8.6-imagick
+  - php8.6-imap
+  - php8.6-inotify
   - php8.6-interbase
   - php8.6-intl
   - php8.6-ldap
+  - php8.6-libvirt-php
   - php8.6-litespeed
+  - php8.6-lz4
+  - php8.6-mailparse
+  - php8.6-maxminddb
   - php8.6-mbstring
+  - php8.6-mcrypt
+  - php8.6-memcache
+  - php8.6-memcached
+  - php8.6-mongodb
+  - php8.6-msgpack
+  - php8.6-mustache
   - php8.6-mysql
+  - php8.6-mysqlnd-ed25519
+  - php8.6-mysqlnd-parsec
+  - php8.6-oauth
   - php8.6-odbc
+  - php8.6-openswoole
+  - php8.6-opentelemetry
+  - php8.6-pcov
+  - php8.6-pdo-sqlsrv
   - php8.6-pgsql
+  - php8.6-phalcon5
   - php8.6-phpdbg
+  - php8.6-phpser
+  - php8.6-pinba
+  - php8.6-pq
+  - php8.6-protobuf
+  - php8.6-ps
+  - php8.6-pspell
+  - php8.6-psr
+  - php8.6-raphf
+  - php8.6-rdkafka
   - php8.6-readline
+  - php8.6-redis
+  - php8.6-rrd
+  - php8.6-smbclient
   - php8.6-snmp
   - php8.6-soap
   - php8.6-sqlite3
+  - php8.6-sqlsrv
+  - php8.6-ssh2
+  - php8.6-stomp
   - php8.6-sybase
   - php8.6-tidy
+  - php8.6-uopz
+  - php8.6-uploadprogress
+  - php8.6-uuid
+  - php8.6-vips
+  - php8.6-xdebug
+  - php8.6-xhprof
+  - php8.6-xlswriter
   - php8.6-xml
+  - php8.6-xmlrpc
   - php8.6-xsl
+  - php8.6-yac
+  - php8.6-yaml
   - php8.6-zip
+  - php8.6-zmq
+  - php8.6-zstd
   - php-amqp
   - php-apcu
   - php-apcu-bc
@@ -3855,7 +4064,9 @@ php_pkg_trixie:
   - php-cli
   - php-common
   - php-curl
+  - php-dba
   - php-decimal
+  - php-deepclone
   - php-dio
   - php-ds
   - php-enchant
@@ -3889,13 +4100,17 @@ php_pkg_trixie:
   - php-mongo
   - php-mongodb
   - php-msgpack
+  - php-mustache
   - php-mysql
+  - php-mysqlnd-ed25519
   - php-mysqlnd-ms
+  - php-mysqlnd-parsec
   - php-oauth
   - php-odbc
   - php-openswoole
   - php-opentelemetry
   - php-pcov
+  - php-pdo-sqlsrv
   - php-pear
   - php-pgsql
   - php-phalcon
@@ -3903,6 +4118,7 @@ php_pkg_trixie:
   - php-phalcon4
   - php-phalcon5
   - php-phpdbg
+  - php-phpser
   - php-pinba
   - php-pq
   - php-protobuf
@@ -3921,6 +4137,7 @@ php_pkg_trixie:
   - php-sodium
   - php-solr
   - php-sqlite3
+  - php-sqlsrv
   - php-ssh2
   - php-stomp
   - php-swoole
@@ -3965,6 +4182,15 @@ php_pkg_jammy:
   - libgd-tools
   - libmpdec++4
   - libmpdec4
+  - libmustache6
+  - libpcre16-3
+  - libpcre2-16-0
+  - libpcre2-32-0
+  - libpcre2-8-0
+  - libpcre2-posix3
+  - libpcre3
+  - libpcre32-3
+  - libpcrecpp0v5
   - libphp5.6-embed
   - libphp7.0-embed
   - libphp7.1-embed
@@ -3982,6 +4208,8 @@ php_pkg_jammy:
   - libxml2
   - libxml2-doc
   - libxml2-utils
+  - pcre2-utils
+  - pcregrep
   - php
   - php5.6
   - php5.6-amqp
@@ -4093,6 +4321,7 @@ php_pkg_jammy:
   - php7.0-intl
   - php7.0-json
   - php7.0-ldap
+  - php7.0-libvirt-php
   - php7.0-litespeed
   - php7.0-lua
   - php7.0-lz4
@@ -4179,6 +4408,7 @@ php_pkg_jammy:
   - php7.1-intl
   - php7.1-json
   - php7.1-ldap
+  - php7.1-libvirt-php
   - php7.1-litespeed
   - php7.1-lua
   - php7.1-lz4
@@ -4269,6 +4499,7 @@ php_pkg_jammy:
   - php7.2-intl
   - php7.2-json
   - php7.2-ldap
+  - php7.2-libvirt-php
   - php7.2-litespeed
   - php7.2-lua
   - php7.2-lz4
@@ -4360,6 +4591,7 @@ php_pkg_jammy:
   - php7.3-intl
   - php7.3-json
   - php7.3-ldap
+  - php7.3-libvirt-php
   - php7.3-litespeed
   - php7.3-lua
   - php7.3-lz4
@@ -4452,6 +4684,7 @@ php_pkg_jammy:
   - php7.4-intl
   - php7.4-json
   - php7.4-ldap
+  - php7.4-libvirt-php
   - php7.4-litespeed
   - php7.4-lua
   - php7.4-lz4
@@ -4539,6 +4772,7 @@ php_pkg_jammy:
   - php8.0-interbase
   - php8.0-intl
   - php8.0-ldap
+  - php8.0-libvirt-php
   - php8.0-litespeed
   - php8.0-lz4
   - php8.0-mailparse
@@ -4549,11 +4783,13 @@ php_pkg_jammy:
   - php8.0-memcached
   - php8.0-mongodb
   - php8.0-msgpack
+  - php8.0-mustache
   - php8.0-mysql
   - php8.0-oauth
   - php8.0-odbc
   - php8.0-opcache
   - php8.0-pcov
+  - php8.0-pdo-sqlsrv
   - php8.0-pgsql
   - php8.0-phalcon
   - php8.0-phalcon5
@@ -4624,6 +4860,7 @@ php_pkg_jammy:
   - php8.1-interbase
   - php8.1-intl
   - php8.1-ldap
+  - php8.1-libvirt-php
   - php8.1-litespeed
   - php8.1-lz4
   - php8.1-mailparse
@@ -4634,6 +4871,7 @@ php_pkg_jammy:
   - php8.1-memcached
   - php8.1-mongodb
   - php8.1-msgpack
+  - php8.1-mustache
   - php8.1-mysql
   - php8.1-oauth
   - php8.1-odbc
@@ -4660,6 +4898,7 @@ php_pkg_jammy:
   - php8.1-soap
   - php8.1-solr
   - php8.1-sqlite3
+  - php8.1-sqlsrv
   - php8.1-ssh2
   - php8.1-stomp
   - php8.1-sybase
@@ -4691,6 +4930,7 @@ php_pkg_jammy:
   - php8.2-curl
   - php8.2-dba
   - php8.2-decimal
+  - php8.2-deepclone
   - php8.2-dio
   - php8.2-ds
   - php8.2-enchant
@@ -4710,6 +4950,7 @@ php_pkg_jammy:
   - php8.2-interbase
   - php8.2-intl
   - php8.2-ldap
+  - php8.2-libvirt-php
   - php8.2-litespeed
   - php8.2-lz4
   - php8.2-mailparse
@@ -4720,7 +4961,10 @@ php_pkg_jammy:
   - php8.2-memcached
   - php8.2-mongodb
   - php8.2-msgpack
+  - php8.2-mustache
   - php8.2-mysql
+  - php8.2-mysqlnd-ed25519
+  - php8.2-mysqlnd-parsec
   - php8.2-oauth
   - php8.2-odbc
   - php8.2-opcache
@@ -4731,6 +4975,8 @@ php_pkg_jammy:
   - php8.2-phalcon
   - php8.2-phalcon5
   - php8.2-phpdbg
+  - php8.2-phpser
+  - php8.2-pinba
   - php8.2-pq
   - php8.2-protobuf
   - php8.2-ps
@@ -4746,6 +4992,7 @@ php_pkg_jammy:
   - php8.2-soap
   - php8.2-solr
   - php8.2-sqlite3
+  - php8.2-sqlsrv
   - php8.2-ssh2
   - php8.2-stomp
   - php8.2-swoole
@@ -4778,6 +5025,7 @@ php_pkg_jammy:
   - php8.3-curl
   - php8.3-dba
   - php8.3-decimal
+  - php8.3-deepclone
   - php8.3-dio
   - php8.3-ds
   - php8.3-enchant
@@ -4797,6 +5045,7 @@ php_pkg_jammy:
   - php8.3-interbase
   - php8.3-intl
   - php8.3-ldap
+  - php8.3-libvirt-php
   - php8.3-litespeed
   - php8.3-lz4
   - php8.3-mailparse
@@ -4807,17 +5056,22 @@ php_pkg_jammy:
   - php8.3-memcached
   - php8.3-mongodb
   - php8.3-msgpack
+  - php8.3-mustache
   - php8.3-mysql
+  - php8.3-mysqlnd-ed25519
+  - php8.3-mysqlnd-parsec
   - php8.3-oauth
   - php8.3-odbc
   - php8.3-opcache
   - php8.3-openswoole
   - php8.3-opentelemetry
   - php8.3-pcov
+  - php8.3-pdo-sqlsrv
   - php8.3-pgsql
   - php8.3-phalcon
   - php8.3-phalcon5
   - php8.3-phpdbg
+  - php8.3-phpser
   - php8.3-pinba
   - php8.3-pq
   - php8.3-protobuf
@@ -4834,6 +5088,7 @@ php_pkg_jammy:
   - php8.3-soap
   - php8.3-solr
   - php8.3-sqlite3
+  - php8.3-sqlsrv
   - php8.3-ssh2
   - php8.3-stomp
   - php8.3-swoole
@@ -4866,6 +5121,7 @@ php_pkg_jammy:
   - php8.4-curl
   - php8.4-dba
   - php8.4-decimal
+  - php8.4-deepclone
   - php8.4-dio
   - php8.4-ds
   - php8.4-enchant
@@ -4885,6 +5141,7 @@ php_pkg_jammy:
   - php8.4-interbase
   - php8.4-intl
   - php8.4-ldap
+  - php8.4-libvirt-php
   - php8.4-litespeed
   - php8.4-lz4
   - php8.4-mailparse
@@ -4895,17 +5152,22 @@ php_pkg_jammy:
   - php8.4-memcached
   - php8.4-mongodb
   - php8.4-msgpack
+  - php8.4-mustache
   - php8.4-mysql
+  - php8.4-mysqlnd-ed25519
+  - php8.4-mysqlnd-parsec
   - php8.4-oauth
   - php8.4-odbc
   - php8.4-opcache
   - php8.4-openswoole
   - php8.4-opentelemetry
   - php8.4-pcov
+  - php8.4-pdo-sqlsrv
   - php8.4-pgsql
   - php8.4-phalcon
   - php8.4-phalcon5
   - php8.4-phpdbg
+  - php8.4-phpser
   - php8.4-pinba
   - php8.4-pq
   - php8.4-protobuf
@@ -4922,6 +5184,7 @@ php_pkg_jammy:
   - php8.4-soap
   - php8.4-solr
   - php8.4-sqlite3
+  - php8.4-sqlsrv
   - php8.4-ssh2
   - php8.4-stomp
   - php8.4-swoole
@@ -4954,6 +5217,7 @@ php_pkg_jammy:
   - php8.5-curl
   - php8.5-dba
   - php8.5-decimal
+  - php8.5-deepclone
   - php8.5-dio
   - php8.5-ds
   - php8.5-enchant
@@ -4973,6 +5237,7 @@ php_pkg_jammy:
   - php8.5-interbase
   - php8.5-intl
   - php8.5-ldap
+  - php8.5-libvirt-php
   - php8.5-litespeed
   - php8.5-lz4
   - php8.5-mailparse
@@ -4983,15 +5248,20 @@ php_pkg_jammy:
   - php8.5-memcached
   - php8.5-mongodb
   - php8.5-msgpack
+  - php8.5-mustache
   - php8.5-mysql
+  - php8.5-mysqlnd-ed25519
+  - php8.5-mysqlnd-parsec
   - php8.5-oauth
   - php8.5-odbc
   - php8.5-openswoole
   - php8.5-opentelemetry
   - php8.5-pcov
+  - php8.5-pdo-sqlsrv
   - php8.5-pgsql
   - php8.5-phalcon5
   - php8.5-phpdbg
+  - php8.5-phpser
   - php8.5-pinba
   - php8.5-pq
   - php8.5-protobuf
@@ -5008,6 +5278,7 @@ php_pkg_jammy:
   - php8.5-soap
   - php8.5-solr
   - php8.5-sqlite3
+  - php8.5-sqlsrv
   - php8.5-ssh2
   - php8.5-stomp
   - php8.5-swoole
@@ -5029,6 +5300,9 @@ php_pkg_jammy:
   - php8.5-zmq
   - php8.5-zstd
   - php8.6
+  - php8.6-amqp
+  - php8.6-apcu
+  - php8.6-ast
   - php8.6-bcmath
   - php8.6-bz2
   - php8.6-cgi
@@ -5036,28 +5310,87 @@ php_pkg_jammy:
   - php8.6-common
   - php8.6-curl
   - php8.6-dba
+  - php8.6-decimal
+  - php8.6-deepclone
+  - php8.6-dio
+  - php8.6-ds
   - php8.6-enchant
+  - php8.6-excimer
   - php8.6-fpm
   - php8.6-gd
+  - php8.6-gearman
+  - php8.6-gmagick
   - php8.6-gmp
+  - php8.6-gnupg
+  - php8.6-grpc
+  - php8.6-http
+  - php8.6-igbinary
+  - php8.6-imagick
+  - php8.6-imap
+  - php8.6-inotify
   - php8.6-interbase
   - php8.6-intl
   - php8.6-ldap
+  - php8.6-libvirt-php
   - php8.6-litespeed
+  - php8.6-lz4
+  - php8.6-mailparse
+  - php8.6-maxminddb
   - php8.6-mbstring
+  - php8.6-mcrypt
+  - php8.6-memcache
+  - php8.6-memcached
+  - php8.6-mongodb
+  - php8.6-msgpack
+  - php8.6-mustache
   - php8.6-mysql
+  - php8.6-mysqlnd-ed25519
+  - php8.6-mysqlnd-parsec
+  - php8.6-oauth
   - php8.6-odbc
+  - php8.6-openswoole
+  - php8.6-opentelemetry
+  - php8.6-pcov
+  - php8.6-pdo-sqlsrv
   - php8.6-pgsql
+  - php8.6-phalcon5
   - php8.6-phpdbg
+  - php8.6-phpser
+  - php8.6-pinba
+  - php8.6-pq
+  - php8.6-protobuf
+  - php8.6-ps
+  - php8.6-pspell
+  - php8.6-psr
+  - php8.6-raphf
+  - php8.6-rdkafka
   - php8.6-readline
+  - php8.6-redis
+  - php8.6-rrd
+  - php8.6-smbclient
   - php8.6-snmp
   - php8.6-soap
   - php8.6-sqlite3
+  - php8.6-sqlsrv
+  - php8.6-ssh2
+  - php8.6-stomp
   - php8.6-sybase
   - php8.6-tidy
+  - php8.6-uopz
+  - php8.6-uploadprogress
+  - php8.6-uuid
+  - php8.6-vips
+  - php8.6-xdebug
+  - php8.6-xhprof
+  - php8.6-xlswriter
   - php8.6-xml
+  - php8.6-xmlrpc
   - php8.6-xsl
+  - php8.6-yac
+  - php8.6-yaml
   - php8.6-zip
+  - php8.6-zmq
+  - php8.6-zstd
   - php-amqp
   - php-apcu
   - php-apcu-bc
@@ -5068,7 +5401,9 @@ php_pkg_jammy:
   - php-cli
   - php-common
   - php-curl
+  - php-dba
   - php-decimal
+  - php-deepclone
   - php-dio
   - php-ds
   - php-enchant
@@ -5089,6 +5424,7 @@ php_pkg_jammy:
   - php-intl
   - php-json
   - php-ldap
+  - php-libvirt-php
   - php-litespeed
   - php-lz4
   - php-mailparse
@@ -5100,19 +5436,24 @@ php_pkg_jammy:
   - php-mongo
   - php-mongodb
   - php-msgpack
+  - php-mustache
   - php-mysql
+  - php-mysqlnd-ed25519
   - php-mysqlnd-ms
+  - php-mysqlnd-parsec
   - php-oauth
   - php-odbc
   - php-openswoole
   - php-opentelemetry
   - php-pcov
+  - php-pdo-sqlsrv
   - php-pgsql
   - php-phalcon
   - php-phalcon3
   - php-phalcon4
   - php-phalcon5
   - php-phpdbg
+  - php-phpser
   - php-pinba
   - php-pq
   - php-protobuf
@@ -5130,6 +5471,7 @@ php_pkg_jammy:
   - php-sodium
   - php-solr
   - php-sqlite3
+  - php-sqlsrv
   - php-ssh2
   - php-stomp
   - php-swoole
@@ -5174,6 +5516,15 @@ php_pkg_noble:
   - libgd-tools
   - libmpdec++4
   - libmpdec4
+  - libmustache6
+  - libpcre16-3
+  - libpcre2-16-0
+  - libpcre2-32-0
+  - libpcre2-8-0
+  - libpcre2-posix3
+  - libpcre3
+  - libpcre32-3
+  - libpcrecpp0v5
   - libphp5.6-embed
   - libphp7.0-embed
   - libphp7.1-embed
@@ -5188,6 +5539,8 @@ php_pkg_noble:
   - libphp8.5-embed
   - libphp8.6-embed
   - libphp-embed
+  - pcre2-utils
+  - pcregrep
   - php
   - php5.6
   - php5.6-amqp
@@ -5299,6 +5652,7 @@ php_pkg_noble:
   - php7.0-intl
   - php7.0-json
   - php7.0-ldap
+  - php7.0-libvirt-php
   - php7.0-litespeed
   - php7.0-lua
   - php7.0-lz4
@@ -5385,6 +5739,7 @@ php_pkg_noble:
   - php7.1-intl
   - php7.1-json
   - php7.1-ldap
+  - php7.1-libvirt-php
   - php7.1-litespeed
   - php7.1-lua
   - php7.1-lz4
@@ -5475,6 +5830,7 @@ php_pkg_noble:
   - php7.2-intl
   - php7.2-json
   - php7.2-ldap
+  - php7.2-libvirt-php
   - php7.2-litespeed
   - php7.2-lua
   - php7.2-lz4
@@ -5566,6 +5922,7 @@ php_pkg_noble:
   - php7.3-intl
   - php7.3-json
   - php7.3-ldap
+  - php7.3-libvirt-php
   - php7.3-litespeed
   - php7.3-lua
   - php7.3-lz4
@@ -5658,6 +6015,7 @@ php_pkg_noble:
   - php7.4-intl
   - php7.4-json
   - php7.4-ldap
+  - php7.4-libvirt-php
   - php7.4-litespeed
   - php7.4-lua
   - php7.4-lz4
@@ -5745,6 +6103,7 @@ php_pkg_noble:
   - php8.0-interbase
   - php8.0-intl
   - php8.0-ldap
+  - php8.0-libvirt-php
   - php8.0-litespeed
   - php8.0-lz4
   - php8.0-mailparse
@@ -5755,11 +6114,13 @@ php_pkg_noble:
   - php8.0-memcached
   - php8.0-mongodb
   - php8.0-msgpack
+  - php8.0-mustache
   - php8.0-mysql
   - php8.0-oauth
   - php8.0-odbc
   - php8.0-opcache
   - php8.0-pcov
+  - php8.0-pdo-sqlsrv
   - php8.0-pgsql
   - php8.0-phalcon
   - php8.0-phalcon5
@@ -5830,6 +6191,7 @@ php_pkg_noble:
   - php8.1-interbase
   - php8.1-intl
   - php8.1-ldap
+  - php8.1-libvirt-php
   - php8.1-litespeed
   - php8.1-lz4
   - php8.1-mailparse
@@ -5840,6 +6202,7 @@ php_pkg_noble:
   - php8.1-memcached
   - php8.1-mongodb
   - php8.1-msgpack
+  - php8.1-mustache
   - php8.1-mysql
   - php8.1-oauth
   - php8.1-odbc
@@ -5866,6 +6229,7 @@ php_pkg_noble:
   - php8.1-soap
   - php8.1-solr
   - php8.1-sqlite3
+  - php8.1-sqlsrv
   - php8.1-ssh2
   - php8.1-stomp
   - php8.1-sybase
@@ -5897,6 +6261,7 @@ php_pkg_noble:
   - php8.2-curl
   - php8.2-dba
   - php8.2-decimal
+  - php8.2-deepclone
   - php8.2-dio
   - php8.2-ds
   - php8.2-enchant
@@ -5916,6 +6281,7 @@ php_pkg_noble:
   - php8.2-interbase
   - php8.2-intl
   - php8.2-ldap
+  - php8.2-libvirt-php
   - php8.2-litespeed
   - php8.2-lz4
   - php8.2-mailparse
@@ -5926,7 +6292,10 @@ php_pkg_noble:
   - php8.2-memcached
   - php8.2-mongodb
   - php8.2-msgpack
+  - php8.2-mustache
   - php8.2-mysql
+  - php8.2-mysqlnd-ed25519
+  - php8.2-mysqlnd-parsec
   - php8.2-oauth
   - php8.2-odbc
   - php8.2-opcache
@@ -5937,6 +6306,8 @@ php_pkg_noble:
   - php8.2-phalcon
   - php8.2-phalcon5
   - php8.2-phpdbg
+  - php8.2-phpser
+  - php8.2-pinba
   - php8.2-pq
   - php8.2-protobuf
   - php8.2-ps
@@ -5952,6 +6323,7 @@ php_pkg_noble:
   - php8.2-soap
   - php8.2-solr
   - php8.2-sqlite3
+  - php8.2-sqlsrv
   - php8.2-ssh2
   - php8.2-stomp
   - php8.2-swoole
@@ -5984,6 +6356,7 @@ php_pkg_noble:
   - php8.3-curl
   - php8.3-dba
   - php8.3-decimal
+  - php8.3-deepclone
   - php8.3-dio
   - php8.3-ds
   - php8.3-enchant
@@ -6003,6 +6376,7 @@ php_pkg_noble:
   - php8.3-interbase
   - php8.3-intl
   - php8.3-ldap
+  - php8.3-libvirt-php
   - php8.3-litespeed
   - php8.3-lz4
   - php8.3-mailparse
@@ -6013,17 +6387,22 @@ php_pkg_noble:
   - php8.3-memcached
   - php8.3-mongodb
   - php8.3-msgpack
+  - php8.3-mustache
   - php8.3-mysql
+  - php8.3-mysqlnd-ed25519
+  - php8.3-mysqlnd-parsec
   - php8.3-oauth
   - php8.3-odbc
   - php8.3-opcache
   - php8.3-openswoole
   - php8.3-opentelemetry
   - php8.3-pcov
+  - php8.3-pdo-sqlsrv
   - php8.3-pgsql
   - php8.3-phalcon
   - php8.3-phalcon5
   - php8.3-phpdbg
+  - php8.3-phpser
   - php8.3-pinba
   - php8.3-pq
   - php8.3-protobuf
@@ -6040,6 +6419,7 @@ php_pkg_noble:
   - php8.3-soap
   - php8.3-solr
   - php8.3-sqlite3
+  - php8.3-sqlsrv
   - php8.3-ssh2
   - php8.3-stomp
   - php8.3-swoole
@@ -6072,6 +6452,7 @@ php_pkg_noble:
   - php8.4-curl
   - php8.4-dba
   - php8.4-decimal
+  - php8.4-deepclone
   - php8.4-dio
   - php8.4-ds
   - php8.4-enchant
@@ -6091,6 +6472,7 @@ php_pkg_noble:
   - php8.4-interbase
   - php8.4-intl
   - php8.4-ldap
+  - php8.4-libvirt-php
   - php8.4-litespeed
   - php8.4-lz4
   - php8.4-mailparse
@@ -6101,17 +6483,22 @@ php_pkg_noble:
   - php8.4-memcached
   - php8.4-mongodb
   - php8.4-msgpack
+  - php8.4-mustache
   - php8.4-mysql
+  - php8.4-mysqlnd-ed25519
+  - php8.4-mysqlnd-parsec
   - php8.4-oauth
   - php8.4-odbc
   - php8.4-opcache
   - php8.4-openswoole
   - php8.4-opentelemetry
   - php8.4-pcov
+  - php8.4-pdo-sqlsrv
   - php8.4-pgsql
   - php8.4-phalcon
   - php8.4-phalcon5
   - php8.4-phpdbg
+  - php8.4-phpser
   - php8.4-pinba
   - php8.4-pq
   - php8.4-protobuf
@@ -6128,6 +6515,7 @@ php_pkg_noble:
   - php8.4-soap
   - php8.4-solr
   - php8.4-sqlite3
+  - php8.4-sqlsrv
   - php8.4-ssh2
   - php8.4-stomp
   - php8.4-swoole
@@ -6160,6 +6548,7 @@ php_pkg_noble:
   - php8.5-curl
   - php8.5-dba
   - php8.5-decimal
+  - php8.5-deepclone
   - php8.5-dio
   - php8.5-ds
   - php8.5-enchant
@@ -6179,6 +6568,7 @@ php_pkg_noble:
   - php8.5-interbase
   - php8.5-intl
   - php8.5-ldap
+  - php8.5-libvirt-php
   - php8.5-litespeed
   - php8.5-lz4
   - php8.5-mailparse
@@ -6189,15 +6579,20 @@ php_pkg_noble:
   - php8.5-memcached
   - php8.5-mongodb
   - php8.5-msgpack
+  - php8.5-mustache
   - php8.5-mysql
+  - php8.5-mysqlnd-ed25519
+  - php8.5-mysqlnd-parsec
   - php8.5-oauth
   - php8.5-odbc
   - php8.5-openswoole
   - php8.5-opentelemetry
   - php8.5-pcov
+  - php8.5-pdo-sqlsrv
   - php8.5-pgsql
   - php8.5-phalcon5
   - php8.5-phpdbg
+  - php8.5-phpser
   - php8.5-pinba
   - php8.5-pq
   - php8.5-protobuf
@@ -6214,6 +6609,7 @@ php_pkg_noble:
   - php8.5-soap
   - php8.5-solr
   - php8.5-sqlite3
+  - php8.5-sqlsrv
   - php8.5-ssh2
   - php8.5-stomp
   - php8.5-swoole
@@ -6235,6 +6631,8 @@ php_pkg_noble:
   - php8.5-zmq
   - php8.5-zstd
   - php8.6
+  - php8.6-amqp
+  - php8.6-apcu
   - php8.6-ast
   - php8.6-bcmath
   - php8.6-bz2
@@ -6243,28 +6641,87 @@ php_pkg_noble:
   - php8.6-common
   - php8.6-curl
   - php8.6-dba
+  - php8.6-decimal
+  - php8.6-deepclone
+  - php8.6-dio
+  - php8.6-ds
   - php8.6-enchant
+  - php8.6-excimer
   - php8.6-fpm
   - php8.6-gd
+  - php8.6-gearman
+  - php8.6-gmagick
   - php8.6-gmp
+  - php8.6-gnupg
+  - php8.6-grpc
+  - php8.6-http
+  - php8.6-igbinary
+  - php8.6-imagick
+  - php8.6-imap
+  - php8.6-inotify
   - php8.6-interbase
   - php8.6-intl
   - php8.6-ldap
+  - php8.6-libvirt-php
   - php8.6-litespeed
+  - php8.6-lz4
+  - php8.6-mailparse
+  - php8.6-maxminddb
   - php8.6-mbstring
+  - php8.6-mcrypt
+  - php8.6-memcache
+  - php8.6-memcached
+  - php8.6-mongodb
+  - php8.6-msgpack
+  - php8.6-mustache
   - php8.6-mysql
+  - php8.6-mysqlnd-ed25519
+  - php8.6-mysqlnd-parsec
+  - php8.6-oauth
   - php8.6-odbc
+  - php8.6-openswoole
+  - php8.6-opentelemetry
+  - php8.6-pcov
+  - php8.6-pdo-sqlsrv
   - php8.6-pgsql
+  - php8.6-phalcon5
   - php8.6-phpdbg
+  - php8.6-phpser
+  - php8.6-pinba
+  - php8.6-pq
+  - php8.6-protobuf
+  - php8.6-ps
+  - php8.6-pspell
+  - php8.6-psr
+  - php8.6-raphf
+  - php8.6-rdkafka
   - php8.6-readline
+  - php8.6-redis
+  - php8.6-rrd
+  - php8.6-smbclient
   - php8.6-snmp
   - php8.6-soap
   - php8.6-sqlite3
+  - php8.6-sqlsrv
+  - php8.6-ssh2
+  - php8.6-stomp
   - php8.6-sybase
   - php8.6-tidy
+  - php8.6-uopz
+  - php8.6-uploadprogress
+  - php8.6-uuid
+  - php8.6-vips
+  - php8.6-xdebug
+  - php8.6-xhprof
+  - php8.6-xlswriter
   - php8.6-xml
+  - php8.6-xmlrpc
   - php8.6-xsl
+  - php8.6-yac
+  - php8.6-yaml
   - php8.6-zip
+  - php8.6-zmq
+  - php8.6-zstd
   - php-amqp
   - php-apcu
   - php-apcu-bc
@@ -6275,7 +6732,9 @@ php_pkg_noble:
   - php-cli
   - php-common
   - php-curl
+  - php-dba
   - php-decimal
+  - php-deepclone
   - php-dio
   - php-ds
   - php-enchant
@@ -6296,6 +6755,7 @@ php_pkg_noble:
   - php-intl
   - php-json
   - php-ldap
+  - php-libvirt-php
   - php-litespeed
   - php-lz4
   - php-mailparse
@@ -6307,19 +6767,24 @@ php_pkg_noble:
   - php-mongo
   - php-mongodb
   - php-msgpack
+  - php-mustache
   - php-mysql
+  - php-mysqlnd-ed25519
   - php-mysqlnd-ms
+  - php-mysqlnd-parsec
   - php-oauth
   - php-odbc
   - php-openswoole
   - php-opentelemetry
   - php-pcov
+  - php-pdo-sqlsrv
   - php-pgsql
   - php-phalcon
   - php-phalcon3
   - php-phalcon4
   - php-phalcon5
   - php-phpdbg
+  - php-phpser
   - php-pinba
   - php-pq
   - php-protobuf
@@ -6337,6 +6802,7 @@ php_pkg_noble:
   - php-sodium
   - php-solr
   - php-sqlite3
+  - php-sqlsrv
   - php-ssh2
   - php-stomp
   - php-swoole
@@ -6377,7 +6843,14 @@ php_pkg_resolute:
   - libapache2-mod-php8.6
   - libgd3
   - libgd-tools
+  - libmpdec++4
+  - libmpdec4
+  - libmustache6
   - libpcre16-3
+  - libpcre2-16-0
+  - libpcre2-32-0
+  - libpcre2-8-0
+  - libpcre2-posix3
   - libpcre3
   - libpcre32-3
   - libpcrecpp0v5
@@ -6395,6 +6868,7 @@ php_pkg_resolute:
   - libphp8.5-embed
   - libphp8.6-embed
   - libphp-embed
+  - pcre2-utils
   - pcregrep
   - php
   - php5.6
@@ -6472,6 +6946,7 @@ php_pkg_resolute:
   - php5.6-yac
   - php5.6-yaml
   - php5.6-zip
+  - php5.6-zmq
   - php7.0
   - php7.0-amqp
   - php7.0-apcu
@@ -6503,6 +6978,7 @@ php_pkg_resolute:
   - php7.0-intl
   - php7.0-json
   - php7.0-ldap
+  - php7.0-libvirt-php
   - php7.0-litespeed
   - php7.0-lua
   - php7.0-lz4
@@ -6554,6 +7030,7 @@ php_pkg_resolute:
   - php7.0-yac
   - php7.0-yaml
   - php7.0-zip
+  - php7.0-zmq
   - php7.0-zstd
   - php7.1
   - php7.1-amqp
@@ -6587,6 +7064,7 @@ php_pkg_resolute:
   - php7.1-intl
   - php7.1-json
   - php7.1-ldap
+  - php7.1-libvirt-php
   - php7.1-litespeed
   - php7.1-lua
   - php7.1-lz4
@@ -6641,6 +7119,7 @@ php_pkg_resolute:
   - php7.1-yac
   - php7.1-yaml
   - php7.1-zip
+  - php7.1-zmq
   - php7.1-zstd
   - php7.2
   - php7.2-amqp
@@ -6675,6 +7154,7 @@ php_pkg_resolute:
   - php7.2-intl
   - php7.2-json
   - php7.2-ldap
+  - php7.2-libvirt-php
   - php7.2-litespeed
   - php7.2-lua
   - php7.2-lz4
@@ -6731,6 +7211,7 @@ php_pkg_resolute:
   - php7.2-yac
   - php7.2-yaml
   - php7.2-zip
+  - php7.2-zmq
   - php7.2-zstd
   - php7.3
   - php7.3-amqp
@@ -6764,6 +7245,7 @@ php_pkg_resolute:
   - php7.3-intl
   - php7.3-json
   - php7.3-ldap
+  - php7.3-libvirt-php
   - php7.3-litespeed
   - php7.3-lua
   - php7.3-lz4
@@ -6820,6 +7302,7 @@ php_pkg_resolute:
   - php7.3-yac
   - php7.3-yaml
   - php7.3-zip
+  - php7.3-zmq
   - php7.3-zstd
   - php7.4
   - php7.4-amqp
@@ -6854,6 +7337,7 @@ php_pkg_resolute:
   - php7.4-intl
   - php7.4-json
   - php7.4-ldap
+  - php7.4-libvirt-php
   - php7.4-litespeed
   - php7.4-lua
   - php7.4-lz4
@@ -6908,6 +7392,7 @@ php_pkg_resolute:
   - php7.4-yac
   - php7.4-yaml
   - php7.4-zip
+  - php7.4-zmq
   - php7.4-zstd
   - php8.0
   - php8.0-amqp
@@ -6940,6 +7425,7 @@ php_pkg_resolute:
   - php8.0-interbase
   - php8.0-intl
   - php8.0-ldap
+  - php8.0-libvirt-php
   - php8.0-litespeed
   - php8.0-lz4
   - php8.0-mailparse
@@ -6950,11 +7436,13 @@ php_pkg_resolute:
   - php8.0-memcached
   - php8.0-mongodb
   - php8.0-msgpack
+  - php8.0-mustache
   - php8.0-mysql
   - php8.0-oauth
   - php8.0-odbc
   - php8.0-opcache
   - php8.0-pcov
+  - php8.0-pdo-sqlsrv
   - php8.0-pgsql
   - php8.0-phalcon
   - php8.0-phalcon5
@@ -6979,6 +7467,7 @@ php_pkg_resolute:
   - php8.0-stomp
   - php8.0-sybase
   - php8.0-tidy
+  - php8.0-uopz
   - php8.0-uploadprogress
   - php8.0-uuid
   - php8.0-vips
@@ -6991,6 +7480,7 @@ php_pkg_resolute:
   - php8.0-yac
   - php8.0-yaml
   - php8.0-zip
+  - php8.0-zmq
   - php8.0-zstd
   - php8.1
   - php8.1-amqp
@@ -7023,6 +7513,7 @@ php_pkg_resolute:
   - php8.1-interbase
   - php8.1-intl
   - php8.1-ldap
+  - php8.1-libvirt-php
   - php8.1-litespeed
   - php8.1-lz4
   - php8.1-mailparse
@@ -7033,6 +7524,7 @@ php_pkg_resolute:
   - php8.1-memcached
   - php8.1-mongodb
   - php8.1-msgpack
+  - php8.1-mustache
   - php8.1-mysql
   - php8.1-oauth
   - php8.1-odbc
@@ -7059,10 +7551,12 @@ php_pkg_resolute:
   - php8.1-soap
   - php8.1-solr
   - php8.1-sqlite3
+  - php8.1-sqlsrv
   - php8.1-ssh2
   - php8.1-stomp
   - php8.1-sybase
   - php8.1-tidy
+  - php8.1-uopz
   - php8.1-uploadprogress
   - php8.1-uuid
   - php8.1-vips
@@ -7075,6 +7569,7 @@ php_pkg_resolute:
   - php8.1-yac
   - php8.1-yaml
   - php8.1-zip
+  - php8.1-zmq
   - php8.1-zstd
   - php8.2
   - php8.2-amqp
@@ -7088,6 +7583,7 @@ php_pkg_resolute:
   - php8.2-curl
   - php8.2-dba
   - php8.2-decimal
+  - php8.2-deepclone
   - php8.2-dio
   - php8.2-ds
   - php8.2-enchant
@@ -7107,6 +7603,7 @@ php_pkg_resolute:
   - php8.2-interbase
   - php8.2-intl
   - php8.2-ldap
+  - php8.2-libvirt-php
   - php8.2-litespeed
   - php8.2-lz4
   - php8.2-mailparse
@@ -7117,7 +7614,10 @@ php_pkg_resolute:
   - php8.2-memcached
   - php8.2-mongodb
   - php8.2-msgpack
+  - php8.2-mustache
   - php8.2-mysql
+  - php8.2-mysqlnd-ed25519
+  - php8.2-mysqlnd-parsec
   - php8.2-oauth
   - php8.2-odbc
   - php8.2-opcache
@@ -7128,6 +7628,8 @@ php_pkg_resolute:
   - php8.2-phalcon
   - php8.2-phalcon5
   - php8.2-phpdbg
+  - php8.2-phpser
+  - php8.2-pinba
   - php8.2-pq
   - php8.2-protobuf
   - php8.2-ps
@@ -7143,11 +7645,13 @@ php_pkg_resolute:
   - php8.2-soap
   - php8.2-solr
   - php8.2-sqlite3
+  - php8.2-sqlsrv
   - php8.2-ssh2
   - php8.2-stomp
   - php8.2-swoole
   - php8.2-sybase
   - php8.2-tidy
+  - php8.2-uopz
   - php8.2-uploadprogress
   - php8.2-uuid
   - php8.2-vips
@@ -7160,6 +7664,7 @@ php_pkg_resolute:
   - php8.2-yac
   - php8.2-yaml
   - php8.2-zip
+  - php8.2-zmq
   - php8.2-zstd
   - php8.3
   - php8.3-amqp
@@ -7173,6 +7678,7 @@ php_pkg_resolute:
   - php8.3-curl
   - php8.3-dba
   - php8.3-decimal
+  - php8.3-deepclone
   - php8.3-dio
   - php8.3-ds
   - php8.3-enchant
@@ -7192,6 +7698,7 @@ php_pkg_resolute:
   - php8.3-interbase
   - php8.3-intl
   - php8.3-ldap
+  - php8.3-libvirt-php
   - php8.3-litespeed
   - php8.3-lz4
   - php8.3-mailparse
@@ -7202,17 +7709,22 @@ php_pkg_resolute:
   - php8.3-memcached
   - php8.3-mongodb
   - php8.3-msgpack
+  - php8.3-mustache
   - php8.3-mysql
+  - php8.3-mysqlnd-ed25519
+  - php8.3-mysqlnd-parsec
   - php8.3-oauth
   - php8.3-odbc
   - php8.3-opcache
   - php8.3-openswoole
   - php8.3-opentelemetry
   - php8.3-pcov
+  - php8.3-pdo-sqlsrv
   - php8.3-pgsql
   - php8.3-phalcon
   - php8.3-phalcon5
   - php8.3-phpdbg
+  - php8.3-phpser
   - php8.3-pinba
   - php8.3-pq
   - php8.3-protobuf
@@ -7229,11 +7741,13 @@ php_pkg_resolute:
   - php8.3-soap
   - php8.3-solr
   - php8.3-sqlite3
+  - php8.3-sqlsrv
   - php8.3-ssh2
   - php8.3-stomp
   - php8.3-swoole
   - php8.3-sybase
   - php8.3-tidy
+  - php8.3-uopz
   - php8.3-uploadprogress
   - php8.3-uuid
   - php8.3-vips
@@ -7246,6 +7760,7 @@ php_pkg_resolute:
   - php8.3-yac
   - php8.3-yaml
   - php8.3-zip
+  - php8.3-zmq
   - php8.3-zstd
   - php8.4
   - php8.4-amqp
@@ -7259,6 +7774,7 @@ php_pkg_resolute:
   - php8.4-curl
   - php8.4-dba
   - php8.4-decimal
+  - php8.4-deepclone
   - php8.4-dio
   - php8.4-ds
   - php8.4-enchant
@@ -7278,6 +7794,7 @@ php_pkg_resolute:
   - php8.4-interbase
   - php8.4-intl
   - php8.4-ldap
+  - php8.4-libvirt-php
   - php8.4-litespeed
   - php8.4-lz4
   - php8.4-mailparse
@@ -7288,17 +7805,22 @@ php_pkg_resolute:
   - php8.4-memcached
   - php8.4-mongodb
   - php8.4-msgpack
+  - php8.4-mustache
   - php8.4-mysql
+  - php8.4-mysqlnd-ed25519
+  - php8.4-mysqlnd-parsec
   - php8.4-oauth
   - php8.4-odbc
   - php8.4-opcache
   - php8.4-openswoole
   - php8.4-opentelemetry
   - php8.4-pcov
+  - php8.4-pdo-sqlsrv
   - php8.4-pgsql
   - php8.4-phalcon
   - php8.4-phalcon5
   - php8.4-phpdbg
+  - php8.4-phpser
   - php8.4-pinba
   - php8.4-pq
   - php8.4-protobuf
@@ -7315,11 +7837,13 @@ php_pkg_resolute:
   - php8.4-soap
   - php8.4-solr
   - php8.4-sqlite3
+  - php8.4-sqlsrv
   - php8.4-ssh2
   - php8.4-stomp
   - php8.4-swoole
   - php8.4-sybase
   - php8.4-tidy
+  - php8.4-uopz
   - php8.4-uploadprogress
   - php8.4-uuid
   - php8.4-vips
@@ -7332,6 +7856,7 @@ php_pkg_resolute:
   - php8.4-yac
   - php8.4-yaml
   - php8.4-zip
+  - php8.4-zmq
   - php8.4-zstd
   - php8.5
   - php8.5-amqp
@@ -7345,6 +7870,7 @@ php_pkg_resolute:
   - php8.5-curl
   - php8.5-dba
   - php8.5-decimal
+  - php8.5-deepclone
   - php8.5-dio
   - php8.5-ds
   - php8.5-enchant
@@ -7364,6 +7890,7 @@ php_pkg_resolute:
   - php8.5-interbase
   - php8.5-intl
   - php8.5-ldap
+  - php8.5-libvirt-php
   - php8.5-litespeed
   - php8.5-lz4
   - php8.5-mailparse
@@ -7374,15 +7901,20 @@ php_pkg_resolute:
   - php8.5-memcached
   - php8.5-mongodb
   - php8.5-msgpack
+  - php8.5-mustache
   - php8.5-mysql
+  - php8.5-mysqlnd-ed25519
+  - php8.5-mysqlnd-parsec
   - php8.5-oauth
   - php8.5-odbc
   - php8.5-openswoole
   - php8.5-opentelemetry
   - php8.5-pcov
+  - php8.5-pdo-sqlsrv
   - php8.5-pgsql
   - php8.5-phalcon5
   - php8.5-phpdbg
+  - php8.5-phpser
   - php8.5-pinba
   - php8.5-pq
   - php8.5-protobuf
@@ -7399,11 +7931,13 @@ php_pkg_resolute:
   - php8.5-soap
   - php8.5-solr
   - php8.5-sqlite3
+  - php8.5-sqlsrv
   - php8.5-ssh2
   - php8.5-stomp
   - php8.5-swoole
   - php8.5-sybase
   - php8.5-tidy
+  - php8.5-uopz
   - php8.5-uploadprogress
   - php8.5-uuid
   - php8.5-vips
@@ -7416,8 +7950,11 @@ php_pkg_resolute:
   - php8.5-yac
   - php8.5-yaml
   - php8.5-zip
+  - php8.5-zmq
   - php8.5-zstd
   - php8.6
+  - php8.6-amqp
+  - php8.6-apcu
   - php8.6-ast
   - php8.6-bcmath
   - php8.6-bz2
@@ -7426,28 +7963,87 @@ php_pkg_resolute:
   - php8.6-common
   - php8.6-curl
   - php8.6-dba
+  - php8.6-decimal
+  - php8.6-deepclone
+  - php8.6-dio
+  - php8.6-ds
   - php8.6-enchant
+  - php8.6-excimer
   - php8.6-fpm
   - php8.6-gd
+  - php8.6-gearman
+  - php8.6-gmagick
   - php8.6-gmp
+  - php8.6-gnupg
+  - php8.6-grpc
+  - php8.6-http
+  - php8.6-igbinary
+  - php8.6-imagick
+  - php8.6-imap
+  - php8.6-inotify
   - php8.6-interbase
   - php8.6-intl
   - php8.6-ldap
+  - php8.6-libvirt-php
   - php8.6-litespeed
+  - php8.6-lz4
+  - php8.6-mailparse
+  - php8.6-maxminddb
   - php8.6-mbstring
+  - php8.6-mcrypt
+  - php8.6-memcache
+  - php8.6-memcached
+  - php8.6-mongodb
+  - php8.6-msgpack
+  - php8.6-mustache
   - php8.6-mysql
+  - php8.6-mysqlnd-ed25519
+  - php8.6-mysqlnd-parsec
+  - php8.6-oauth
   - php8.6-odbc
+  - php8.6-openswoole
+  - php8.6-opentelemetry
+  - php8.6-pcov
+  - php8.6-pdo-sqlsrv
   - php8.6-pgsql
+  - php8.6-phalcon5
   - php8.6-phpdbg
+  - php8.6-phpser
+  - php8.6-pinba
+  - php8.6-pq
+  - php8.6-protobuf
+  - php8.6-ps
+  - php8.6-pspell
+  - php8.6-psr
+  - php8.6-raphf
+  - php8.6-rdkafka
   - php8.6-readline
+  - php8.6-redis
+  - php8.6-rrd
+  - php8.6-smbclient
   - php8.6-snmp
   - php8.6-soap
   - php8.6-sqlite3
+  - php8.6-sqlsrv
+  - php8.6-ssh2
+  - php8.6-stomp
   - php8.6-sybase
   - php8.6-tidy
+  - php8.6-uopz
+  - php8.6-uploadprogress
+  - php8.6-uuid
+  - php8.6-vips
+  - php8.6-xdebug
+  - php8.6-xhprof
+  - php8.6-xlswriter
   - php8.6-xml
+  - php8.6-xmlrpc
   - php8.6-xsl
+  - php8.6-yac
+  - php8.6-yaml
   - php8.6-zip
+  - php8.6-zmq
+  - php8.6-zstd
   - php-amqp
   - php-apcu
   - php-apcu-bc
@@ -7458,7 +8054,9 @@ php_pkg_resolute:
   - php-cli
   - php-common
   - php-curl
+  - php-dba
   - php-decimal
+  - php-deepclone
   - php-dio
   - php-ds
   - php-enchant
@@ -7479,6 +8077,7 @@ php_pkg_resolute:
   - php-intl
   - php-json
   - php-ldap
+  - php-libvirt-php
   - php-litespeed
   - php-lz4
   - php-mailparse
@@ -7490,19 +8089,24 @@ php_pkg_resolute:
   - php-mongo
   - php-mongodb
   - php-msgpack
+  - php-mustache
   - php-mysql
+  - php-mysqlnd-ed25519
   - php-mysqlnd-ms
+  - php-mysqlnd-parsec
   - php-oauth
   - php-odbc
   - php-openswoole
   - php-opentelemetry
   - php-pcov
+  - php-pdo-sqlsrv
   - php-pgsql
   - php-phalcon
   - php-phalcon3
   - php-phalcon4
   - php-phalcon5
   - php-phpdbg
+  - php-phpser
   - php-pinba
   - php-pq
   - php-protobuf
@@ -7520,11 +8124,13 @@ php_pkg_resolute:
   - php-sodium
   - php-solr
   - php-sqlite3
+  - php-sqlsrv
   - php-ssh2
   - php-stomp
   - php-swoole
   - php-sybase
   - php-tidy
+  - php-uopz
   - php-uploadprogress
   - php-uuid
   - php-vips
@@ -7537,5 +8143,6 @@ php_pkg_resolute:
   - php-yac
   - php-yaml
   - php-zip
+  - php-zmq
   - php-zstd
 ...

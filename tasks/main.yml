@@ -60,6 +60,14 @@
       tags:
         - php_apt
 
+    # - name: Include PHP local fact tasks
+    #   ansible.builtin.include_tasks: local_facts.yml
+    #   when:
+    #     - php_fpm_packages_present is ansible.builtin.defined
+    #     - php_fpm_packages_present != []
+    #   tags:
+    #     - php_local_facts
+
     - name: Include PHP variable check tasks
       ansible.builtin.include_tasks: check_vars.yml
       tags:

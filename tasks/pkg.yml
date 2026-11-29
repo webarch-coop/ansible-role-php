@@ -295,10 +295,11 @@
         ((php_packages_present.changed is defined) and
         (php_packages_present.changed | bool))
 
-    - name: Set facts for PHP-FPM versions present
-      ansible.builtin.set_fact:
-        php_fpm_packages_present: "{{ php_pkg_present | select('regex', '^php[0-9]{1,2}[.][0-9]{1,2}-fpm$') | sort }}"
-        php_fpm_versions_present: "{{ php_pkg_present | select('regex', '^php[0-9]{1,2}[.][0-9]{1,2}-fpm$') | map('regex_replace', '^php') | map('regex_replace', '-fpm$') | sort }}"
+    # These variables are set in vars/main.yml
+    # - name: Set facts for PHP-FPM versions present
+    #   ansible.builtin.set_fact:
+    #     php_fpm_packages_present: "{{ php_pkg_present | select('regex', '^php[0-9]{1,2}[.][0-9]{1,2}-fpm$') | sort }}"
+    #     php_fpm_versions_present: "{{ php_pkg_present | select('regex', '^php[0-9]{1,2}[.][0-9]{1,2}-fpm$') | map('regex_replace', '^php') | map('regex_replace', '-fpm$') | sort }}"
 
     - name: Debug PHP-FPM packages present
       ansible.builtin.debug:

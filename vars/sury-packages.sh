@@ -18,7 +18,7 @@ sury_distros=(bullseye bookworm trixie jammy noble resolute)
 
 for distro in "${sury_distros[@]}"; do
   # shellcheck disable=SC2016 disable=SC2086
-  packages="$(wget -q https://packages.sury.org/php/dists/${distro}/main/binary-amd64/Packages.gz -O - | gunzip - | grep -e '^Package' | grep -ve '-dbgsym$' -e '-dbg$' -e '-dev$' | sed 's/^Package: /  - /' | sort )"
+  packages="$(wget -q https://packages.sury.org/php/dists/${distro}/main/binary-amd64/Packages.gz -O - | gunzip - | grep -e '^Package' | grep -ve '-dbgsym$' -e '-dbg$' -e '-dev$' -e '^Package-Type' | sed 's/^Package: /  - /' | sort )"
   echo ""
   echo "# ${distro} packages"
   echo "php_pkg_${distro}:"

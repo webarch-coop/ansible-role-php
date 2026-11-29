@@ -1,0 +1,76 @@
+# Copyright 2019-2026 Chris Croome
+#
+# This file is part of the Webarchitects PHP Ansible role.
+#
+# The Webarchitects PHP Ansible role is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# The Webarchitects PHP Ansible role is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License along with the Webarchitects PHP Ansible role. If not, see <https://www.gnu.org/licenses/>.
+---
+- name: PHP Ansible local facts
+  block:
+
+    - name: JC information
+      ansible.builtin.command:
+        cmd: jc -am --json
+      check_mode: false
+      changed_when: false
+      register: php_jc_about
+
+    - name: Set a fact for the JC information
+      ansible.builtin.set_fact:
+        php_jc: "{{ php_jc_about.stdout | ansible.builtin.from_json }}"
+
+    - name: Debug php_jc.version
+      ansible.builtin.debug:
+        var: php_jc.version
+        verbosity: >-
+          {% if ansible_check_mode | ansible.builtin.bool or ansible_diff_mode | ansible.builtin.bool %}0{% else %}1{% endif %}
+
+    - name: JC php_fpm parser present for JC < 1.26.3
+      block:
+
+        - name: JC local parsers directory present
+          ansible.builtin.file:
+            path: /root/.local/share/jc/jcparsers
+            state: directory
+            mode: "0750"
+            owner: root
+            group: root
+
+        - name: JC php_fpm parset present
+          ansible.builtin.copy:
+            src: php_fpm.py
+            dest: /root/.local/share/jc/jcparsers/php_fpm.py
+            mode: "0640"
+            owner: root
+            group: root
+
+      when:
+        - php_jc.version is defined
+        - php_jc.version is ansible.builtin.version('1.26.3', 'lt')
+
+    - name: JC php_fpm parser absent for JC >= 1.26.3
+      ansible.builtin.file:
+        path: /root/.local/share/jc/jcparsers/php_fpm.py
+        state: absent
+      when:
+        - php_jc.version is defined
+        - php_jc.version is ansible.builtin.version('1.26.3', 'ge')
+
+    - name: PHP-FPM packages present
+      ansible.builtin.set_fact:
+        php_fpm_pkg_present: "{{ php_pkg_present | ansible.builtin.select('ansible.builtin.regex', '^php[7-9][.][0-9][-]fpm$') }}"
+
+    # TODO
+    # https://github.com/kellyjonbrazil/jc/issues/546#issuecomment-7258439121
+    # Add facts.d for each version
+    - name: Fail
+      ansible.builtin.fail:
+        msg: "{{ php_fpm_pkg_present }}"
+
+  tags:
+    - php
+    - php_local_facts
+...
