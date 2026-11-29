@@ -142,7 +142,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -192,7 +192,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring

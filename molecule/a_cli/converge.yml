@@ -142,7 +142,7 @@
                   - iconv
                   - igbinary
                   - imagick
-                  - imap
+                  # - imap
                   - intl
                   - ldap
                   - mbstring
@@ -191,7 +191,7 @@
               - php8.2-gd
               - php8.2-gmp
               - php8.2-imagick
-              - php8.2-imap
+              # - php8.2-imap
               - php8.2-intl
               - php8.2-ldap
               - php8.2-mbstring
@@ -308,7 +308,7 @@
                   - iconv
                   - igbinary
                   - imagick
-                  - imap
+                  # - imap
                   - intl
                   - ldap
                   - mbstring
@@ -357,7 +357,7 @@
               - php8.4-gd
               - php8.4-gmp
               - php8.4-imagick
-              - php8.4-imap
+              # - php8.4-imap
               - php8.4-intl
               - php8.4-ldap
               - php8.4-mbstring
@@ -474,7 +474,7 @@
                   - iconv
                   - igbinary
                   - imagick
-                  - imap
+                  # - imap
                   - intl
                   - ldap
                   - mbstring
@@ -523,7 +523,7 @@
               - php8.3-gd
               - php8.3-gmp
               - php8.3-imagick
-              - php8.3-imap
+              # - php8.3-imap
               - php8.3-intl
               - php8.3-ldap
               - php8.3-mbstring
@@ -640,7 +640,7 @@
                   - iconv
                   - igbinary
                   - imagick
-                  - imap
+                  # - imap
                   - intl
                   - ldap
                   - mbstring
@@ -689,7 +689,7 @@
               - php8.5-gd
               - php8.5-gmp
               - php8.5-imagick
-              - php8.5-imap
+              # - php8.5-imap
               - php8.5-intl
               - php8.5-ldap
               - php8.5-mbstring

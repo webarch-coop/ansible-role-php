@@ -143,7 +143,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - json
                     - ldap
@@ -195,7 +195,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - json
                     - ldap
@@ -249,7 +249,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -299,7 +299,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -352,7 +352,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -402,7 +402,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -455,7 +455,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -505,7 +505,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -558,7 +558,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -608,7 +608,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -661,7 +661,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -711,7 +711,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -764,7 +764,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -813,7 +813,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -865,7 +865,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -914,7 +914,7 @@
                     - iconv
                     - igbinary
                     - imagick
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -971,7 +971,7 @@
                     - gettext
                     - gmp
                     - iconv
-                    - imap
+                    # - imap
                     - intl
                     - json
                     - ldap
@@ -1018,7 +1018,7 @@
                     - gettext
                     - gmp
                     - iconv
-                    - imap
+                    # - imap
                     - intl
                     - json
                     - ldap
@@ -1068,7 +1068,7 @@
                     - gettext
                     - gmp
                     - iconv
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -1113,7 +1113,7 @@
                     - gettext
                     - gmp
                     - iconv
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -1161,7 +1161,7 @@
                     - gettext
                     - gmp
                     - iconv
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -1206,7 +1206,7 @@
                     - gettext
                     - gmp
                     - iconv
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -1254,7 +1254,7 @@
                     - gettext
                     - gmp
                     - iconv
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -1299,7 +1299,7 @@
                     - gettext
                     - gmp
                     - iconv
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -1347,7 +1347,7 @@
                     - gettext
                     - gmp
                     - iconv
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
@@ -1392,7 +1392,7 @@
                     - gettext
                     - gmp
                     - iconv
-                    - imap
+                    # - imap
                     - intl
                     - ldap
                     - mbstring
