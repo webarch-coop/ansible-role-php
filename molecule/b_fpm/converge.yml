@@ -438,7 +438,7 @@
                   - iconv
                   - igbinary
                   - imagick
-                  # - imap
+                  - imap
                   - intl
                   - ldap
                   - mbstring
@@ -486,7 +486,7 @@
               - php8.4-gmp
               - php8.4-fpm
               - php8.4-imagick
-              # - php8.4-imap
+              - php8.4-imap
               - php8.4-intl
               - php8.4-ldap
               - php8.4-mbstring
@@ -671,22 +671,22 @@
                   - gettext
                   - gmp
                   - iconv
-                  # - igbinary
-                  # - imagick
+                  - igbinary
+                  - imagick
                   - imap
                   - intl
                   - ldap
                   - mbstring
                   - mysqli
                   - mysqlnd
-                  # - opcache
+                  - opcache
                   - pdo
                   - pdo_mysql
                   - pdo_sqlite
                   - phar
                   - posix
                   - readline
-                  # - redis
+                  - redis
                   - shmop
                   - simplexml
                   - soap
@@ -696,10 +696,10 @@
                   - sysvsem
                   - sysvshm
                   - tokenizer
-                  # - uploadprogress
+                  - uploadprogress
                   - xml
                   - xmlreader
-                  # - xmlrpc
+                  - xmlrpc
                   - xmlwriter
                   - xsl
                   - zip
@@ -720,20 +720,20 @@
               - php8.3-gd
               - php8.3-gmp
               - php8.3-fpm
-              # - php8.3-imagick
+              - php8.3-imagick
               - php8.3-imap
               - php8.3-intl
               - php8.3-ldap
               - php8.3-mbstring
               - php8.3-mysql
-              # - php8.3-opcache
+              - php8.3-opcache
               - php8.3-readline
-              # - php8.3-redis
+              - php8.3-redis
               - php8.3-sqlite3
               - php8.3-soap
-              # - php8.3-uploadprogress
+              - php8.3-uploadprogress
               - php8.3-xml
-              # - php8.3-xmlrpc
+              - php8.3-xmlrpc
               - php8.3-xsl
               - php8.3-zip
               - php-pear
@@ -909,22 +909,22 @@
                   - gettext
                   - gmp
                   - iconv
-                  # - igbinary
-                  # - imagick
-                  # - imap
+                  - igbinary
+                  - imagick
+                  - imap
                   - intl
                   - ldap
                   - mbstring
                   - mysqli
                   - mysqlnd
-                  # - opcache
+                  - opcache
                   - pdo
                   - pdo_mysql
                   - pdo_sqlite
                   - phar
                   - posix
                   - readline
-                  # - redis
+                  - redis
                   - shmop
                   - simplexml
                   - soap
@@ -934,10 +934,10 @@
                   - sysvsem
                   - sysvshm
                   - tokenizer
-                  # - uploadprogress
+                  - uploadprogress
                   - xml
                   - xmlreader
-                  # - xmlrpc
+                  - xmlrpc
                   - xmlwriter
                   - xsl
                   - zip
@@ -958,20 +958,20 @@
               - php8.5-gd
               - php8.5-gmp
               - php8.5-fpm
-              # - php8.5-imagick
-              # - php8.5-imap
+              - php8.5-imagick
+              - php8.5-imap
               - php8.5-intl
               - php8.5-ldap
               - php8.5-mbstring
               - php8.5-mysql
-              # - php8.5-opcache
+              - php8.5-opcache
               - php8.5-readline
-              # - php8.5-redis
+              - php8.5-redis
               - php8.5-sqlite3
               - php8.5-soap
-              # - php8.5-uploadprogress
+              - php8.5-uploadprogress
               - php8.5-xml
-              # - php8.5-xmlrpc
+              - php8.5-xmlrpc
               - php8.5-xsl
               - php8.5-zip
               - php-pear
