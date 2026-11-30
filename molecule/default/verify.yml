@@ -116,7 +116,7 @@
       ansible.builtin.debug:
         var: molecule_php_present
 
-    - name: Set a fact for the results of the PHP SAPIs and module checks for Debian
+    - name: Set a fact for the results of the PHP SAPIs and module checks  # for Debian
       ansible.builtin.set_fact:
         molecule_php_required:
           state: present
@@ -945,752 +945,752 @@
                     - zip
                   state: present
               state: present
-      when: ansible_facts.distribution == "Debian"
+    #   when: ansible_facts.distribution == "Debian"
 
-    - name: Set a fact for the results of the PHP SAPIs and module checks for Ubuntu
-      ansible.builtin.set_fact:
-        molecule_php_required:
-          state: present
-          versions:
-            "7.4":
-              sapis:
-                cli:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - imap
-                    - intl
-                    - json
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlrpc
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-                fpm:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - imap
-                    - intl
-                    - json
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlrpc
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-              state: present
-            "8.0":
-              sapis:
-                cli:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - imap
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-                fpm:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - imap
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-              state: present
-            "8.1":
-              sapis:
-                cli:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - imap
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-                fpm:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - imap
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-              state: present
-            "8.2":
-              sapis:
-                cli:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - imap
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-                fpm:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - imap
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-              state: present
-            "8.3":
-              sapis:
-                cli:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - imap
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-                fpm:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - imap
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-              state: present
-            "8.4":
-              sapis:
-                cli:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-                fpm:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - opcache
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-              state: present
-            "8.5":
-              sapis:
-                cli:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-                fpm:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-              state: present
-            "8.6":
-              sapis:
-                cli:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-                fpm:
-                  modules:
-                    - apcu
-                    - bcmath
-                    - bz2
-                    - calendar
-                    - ctype
-                    - curl
-                    - dom
-                    - exif
-                    - ffi
-                    - fileinfo
-                    - ftp
-                    - gd
-                    - gettext
-                    - gmp
-                    - iconv
-                    - intl
-                    - ldap
-                    - mbstring
-                    - mysqli
-                    - mysqlnd
-                    - pdo
-                    - pdo_mysql
-                    - pdo_sqlite
-                    - phar
-                    - posix
-                    - readline
-                    - shmop
-                    - simplexml
-                    - soap
-                    - sockets
-                    - sqlite3
-                    - sysvmsg
-                    - sysvsem
-                    - sysvshm
-                    - tokenizer
-                    - xml
-                    - xmlreader
-                    - xmlwriter
-                    - xsl
-                    - zip
-                  state: present
-              state: present
-      when: ansible_facts.distribution == "Ubuntu"
+    # - name: Set a fact for the results of the PHP SAPIs and module checks for Ubuntu
+    #   ansible.builtin.set_fact:
+    #     molecule_php_required:
+    #       state: present
+    #       versions:
+    #         "7.4":
+    #           sapis:
+    #             cli:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - imap
+    #                 - intl
+    #                 - json
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlrpc
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #             fpm:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - imap
+    #                 - intl
+    #                 - json
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlrpc
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #           state: present
+    #         "8.0":
+    #           sapis:
+    #             cli:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - imap
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #             fpm:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - imap
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #           state: present
+    #         "8.1":
+    #           sapis:
+    #             cli:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - imap
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #             fpm:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - imap
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #           state: present
+    #         "8.2":
+    #           sapis:
+    #             cli:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - imap
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #             fpm:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - imap
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #           state: present
+    #         "8.3":
+    #           sapis:
+    #             cli:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - imap
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #             fpm:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - imap
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #           state: present
+    #         "8.4":
+    #           sapis:
+    #             cli:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #             fpm:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - opcache
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #           state: present
+    #         "8.5":
+    #           sapis:
+    #             cli:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #             fpm:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #           state: present
+    #         "8.6":
+    #           sapis:
+    #             cli:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #             fpm:
+    #               modules:
+    #                 - apcu
+    #                 - bcmath
+    #                 - bz2
+    #                 - calendar
+    #                 - ctype
+    #                 - curl
+    #                 - dom
+    #                 - exif
+    #                 - ffi
+    #                 - fileinfo
+    #                 - ftp
+    #                 - gd
+    #                 - gettext
+    #                 - gmp
+    #                 - iconv
+    #                 - intl
+    #                 - ldap
+    #                 - mbstring
+    #                 - mysqli
+    #                 - mysqlnd
+    #                 - pdo
+    #                 - pdo_mysql
+    #                 - pdo_sqlite
+    #                 - phar
+    #                 - posix
+    #                 - readline
+    #                 - shmop
+    #                 - simplexml
+    #                 - soap
+    #                 - sockets
+    #                 - sqlite3
+    #                 - sysvmsg
+    #                 - sysvsem
+    #                 - sysvshm
+    #                 - tokenizer
+    #                 - xml
+    #                 - xmlreader
+    #                 - xmlwriter
+    #                 - xsl
+    #                 - zip
+    #               state: present
+    #           state: present
+    #   when: ansible_facts.distribution == "Ubuntu"
 
     - name: Check the PHP configuration present
       block:
