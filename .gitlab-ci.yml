@@ -38,8 +38,8 @@ before_script:
   - molecule --version
   - ansible-galaxy collection list --format=json | yq -o=yaml -P
 stages:
-  - noble
   - resolute
+  - noble
   - trixie
   - bookworm
 trixie:

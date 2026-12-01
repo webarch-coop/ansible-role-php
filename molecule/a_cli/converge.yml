@@ -552,24 +552,24 @@
             version: "8.5"
             state: present
             files:
-              - name: PHP 8.5 opcache configuration
-                path: /etc/php/8.5/mods-available/opcache.ini
-                # state: templated
-                # comments:
-                #   - "configuration for php opcache module"
-                #   - "priority=10"
-                state: present
-                conf_absent:
-                  "opcache.jit": "0"
-                conf:
-                  "zend_extension": "opcache.so"
-              - name: PHP 8.5 CLI opcache symlink
-                path: /etc/php/8.5/cli/conf.d/10-opcache.ini
-                src: /etc/php/8.5/mods-available/opcache.ini
-                state: symlink
-              - name: PHP 8.5 CLI opcache duplicate symlink absent
-                path: /etc/php/8.5/cli/conf.d/20-opcache.ini
-                state: absent
+              # - name: PHP 8.5 opcache configuration
+              #   path: /etc/php/8.5/mods-available/opcache.ini
+              #   # state: templated
+              #   # comments:
+              #   #   - "configuration for php opcache module"
+              #   #   - "priority=10"
+              #   state: present
+              #   conf_absent:
+              #     "opcache.jit": "0"
+              #   conf:
+              #     "zend_extension": "opcache.so"
+              # - name: PHP 8.5 CLI opcache symlink
+              #   path: /etc/php/8.5/cli/conf.d/10-opcache.ini
+              #   src: /etc/php/8.5/mods-available/opcache.ini
+              #   state: symlink
+              # - name: PHP 8.5 CLI opcache duplicate symlink absent
+              #   path: /etc/php/8.5/cli/conf.d/20-opcache.ini
+              #   state: absent
               - name: PHP 8.5 CLI configuration
                 path: /etc/php/8.5/cli/php.ini
                 state: present
@@ -646,7 +646,7 @@
                   - mbstring
                   - mysqli
                   - mysqlnd
-                  - opcache
+                  # - opcache
                   - pdo
                   - pdo_mysql
                   - pdo_sqlite
