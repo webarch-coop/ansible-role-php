@@ -43,24 +43,24 @@ stages:
   - trixie
   - bookworm
 trixie:
-  image: registry.git.coop/webarch/containers/images/trixie:20261107
+  image: registry.git.coop/webarch/containers/images/trixie:20261202
   stage: trixie
   script:
     - pre-commit install
     - pre-commit run --all-files
     - molecule test --all
 bookworm:
-  image: registry.git.coop/webarch/containers/images/bookworm:20261107
+  image: registry.git.coop/webarch/containers/images/bookworm:20261202
   stage: bookworm
   script:
     - molecule test --all
 noble:
-  image: registry.git.coop/webarch/containers/images/noble:20261107
+  image: registry.git.coop/webarch/containers/images/noble:20261202
   stage: noble
   script:
     - molecule test --all
 resolute:
-  image: registry.git.coop/webarch/containers/images/resolute:20261107
+  image: registry.git.coop/webarch/containers/images/resolute:20261202
   stage: resolute
   script:
     - molecule test --all
