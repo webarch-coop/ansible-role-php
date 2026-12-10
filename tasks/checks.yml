@@ -29,6 +29,66 @@
       tags:
         - debug
 
+    - name: Stat PHP-FPM binaries
+      ansible.builtin.stat:
+        path: "/usr/sbin/php-fpm{{ php_fpm_ver }}"
+      register: php_fpm_stat_bin
+      when: php_fpm_ver in php_ver_installed
+      loop: "{{ php_fpm_versions_present }}"
+      loop_control:
+        loop_var: php_fpm_ver
+        label: "{{ php_fpm_ver }}"
+
+    - name: Debug php_fpm_stat_bin
+      ansible.builtin.debug:
+        var: php_fpm_stat_bin
+        verbosity: "{% if ansible_check_mode | bool or ansible_diff_mode | bool %}1{% else %}2{% endif %}"
+      tags:
+        - debug
+
+    - name: Set a fact for the PHP-FPM binaries present
+      ansible.builtin.set_fact:
+        php_fpm_binaries: "{{ php_fpm_stat_bin | community.general.json_query('results[].stat.path') }}"
+
+    - name: Debug php_fpm_binaries
+      ansible.builtin.debug:
+        var: php_fpm_binaries
+        verbosity: "{% if ansible_check_mode | bool or ansible_diff_mode | bool %}0{% else %}1{% endif %}"
+      tags:
+        - debug
+
+    - name: Check -tt output for versions of PHP-FPM present
+      ansible.builtin.command:
+        cmd: "{{ php_fpm_bin }} -tt"
+      check_mode: false
+      changed_when: false
+      register: php_fpm_tt_stderr
+      loop: "{{ php_fpm_binaries }}"
+      loop_control:
+        loop_var: php_fpm_bin
+        label: "{{ php_fpm_bin }}"
+
+    - name: Debug php_fpm_tt_stderr
+      ansible.builtin.debug:
+        var: php_fpm_tt_stderr
+        # verbosity: "{% if ansible_check_mode | bool or ansible_diff_mode | bool %}1{% else %}2{% endif %}"
+      tags:
+        - debug
+
+    - name: Set a fact for the -tt output for PHP-FPM versions present
+      ansible.builtin.set_fact:
+        php_fpm_tt: >-
+          {{ php_fpm_tt_stderr
+          | community.general.json_query('results[].stderr')
+          | ansible.builtin.map('community.general.jc', 'php-fpm') }}
+
+    - name: Debug php_fpm_tt
+      ansible.builtin.debug:
+        var: php_fpm_tt
+        # verbosity: "{% if ansible_check_mode | bool or ansible_diff_mode | bool %}1{% else %}2{% endif %}"
+      tags:
+        - debug
+
     - name: Stat PHP-FPM pool.d directories for the versions of PHP installed
       ansible.builtin.stat:
         path: "/etc/php/{{ php_ver_inst }}/fpm/pool.d"

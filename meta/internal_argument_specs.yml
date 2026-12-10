@@ -163,6 +163,10 @@ argument_specs:
         type: dict
         required: false
         description: Internal dictionary with the results from using the ansible.builtin.file module to ensure that PHP config symlinks are present.
+      php_controller_which_jc:
+        type: dict
+        required: false
+        description: Internal dictionary with the results from using the ansible.builtin.command module to run which jc.
       php_dismods:
         type: list
         elements: str
@@ -315,6 +319,10 @@ argument_specs:
         type: dict
         required: false
         description: Internal variable for the internal argument spec.
+      php_jc_about:
+        type: dict
+        required: false
+        description: Internal dictionary with the results from using the ansible.builtin.command module to run jc -am --json.
       php_mods_available:
         type: list
         elements: str
