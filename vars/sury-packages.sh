@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Ansible managed
 
-# Copyright 2019-2025 Chris Croome
+# Copyright 2019-2026 Chris Croome
 #
 # This file is part of the Webarchitects PHP Ansible role.
 #
