@@ -213,6 +213,11 @@ argument_specs:
         type: dict
         required: false
         description: Internal dictionary with the results from templating a PHP configuration file.
+      php_fpm_binaries:
+        type: list
+        elements: str
+        required: false
+        description: List of PHP-FPM binaries present.
       php_fpm_binary:
         type: dict
         required: false
@@ -266,6 +271,10 @@ argument_specs:
         type: dict
         required: false
         description: Internal dictionary with the results from ensuring a PHP-FPM systemd service is present.
+      php_fpm_stat_bin:
+        type: dict
+        required: false
+        description: Results from the ansible.builtin.stat module.
       php_conf_symlinks_remove:
         type: list
         elements: str
