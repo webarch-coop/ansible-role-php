@@ -57,12 +57,13 @@
       tags:
         - debug
 
-    - name: Include tasks to check -tt output for versions of PHP-FPM present
-      ansible.builtin.include_tasks: check_phpfpm_tt.yml
-      loop: "{{ php_fpm_binaries }}"
-      loop_control:
-        loop_var: php_fpm_bin
-        label: "{{ php_fpm_bin }}"
+    # TODO Add check_phpfpm_tt.yml
+    # - name: Include tasks to check -tt output for versions of PHP-FPM present
+    #   ansible.builtin.include_tasks: check_phpfpm_tt.yml
+    #   loop: "{{ php_fpm_binaries }}"
+    #   loop_control:
+    #     loop_var: php_fpm_bin
+    #     label: "{{ php_fpm_bin }}"
 
     # TODO Munge php_fpm_tt into a more usable format
 
