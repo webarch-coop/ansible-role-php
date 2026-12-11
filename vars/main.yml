@@ -197,7 +197,6 @@ php_mods_ver_present: "{{ php_modules | community.general.json_query('[?state==`
 # For example delete the lines and run:
 # bash ./sury-packages.sh >> main.yml
 
-
 # bullseye packages
 php_pkg_bullseye:
   - debsuryorg-archive-keyring
@@ -1669,6 +1668,7 @@ php_pkg_bookworm:
   - php7.0-rrd
   - php7.0-smbclient
   - php7.0-snmp
+  - php7.0-snuffleupagus
   - php7.0-soap
   - php7.0-sodium
   - php7.0-solr
@@ -1759,6 +1759,7 @@ php_pkg_bookworm:
   - php7.1-rrd
   - php7.1-smbclient
   - php7.1-snmp
+  - php7.1-snuffleupagus
   - php7.1-soap
   - php7.1-sodium
   - php7.1-solr
@@ -1853,6 +1854,7 @@ php_pkg_bookworm:
   - php7.2-rrd
   - php7.2-smbclient
   - php7.2-snmp
+  - php7.2-snuffleupagus
   - php7.2-soap
   - php7.2-sodium
   - php7.2-solr
@@ -1948,6 +1950,7 @@ php_pkg_bookworm:
   - php7.3-rrd
   - php7.3-smbclient
   - php7.3-snmp
+  - php7.3-snuffleupagus
   - php7.3-soap
   - php7.3-solr
   - php7.3-sqlite3
@@ -2041,6 +2044,7 @@ php_pkg_bookworm:
   - php7.4-rrd
   - php7.4-smbclient
   - php7.4-snmp
+  - php7.4-snuffleupagus
   - php7.4-soap
   - php7.4-solr
   - php7.4-sqlite3
@@ -2132,6 +2136,7 @@ php_pkg_bookworm:
   - php8.0-rrd
   - php8.0-smbclient
   - php8.0-snmp
+  - php8.0-snuffleupagus
   - php8.0-soap
   - php8.0-solr
   - php8.0-sqlite3
@@ -2223,6 +2228,7 @@ php_pkg_bookworm:
   - php8.1-rrd
   - php8.1-smbclient
   - php8.1-snmp
+  - php8.1-snuffleupagus
   - php8.1-soap
   - php8.1-solr
   - php8.1-sqlite3
@@ -2320,6 +2326,7 @@ php_pkg_bookworm:
   - php8.2-rrd
   - php8.2-smbclient
   - php8.2-snmp
+  - php8.2-snuffleupagus
   - php8.2-soap
   - php8.2-solr
   - php8.2-sqlite3
@@ -2417,6 +2424,7 @@ php_pkg_bookworm:
   - php8.3-rrd
   - php8.3-smbclient
   - php8.3-snmp
+  - php8.3-snuffleupagus
   - php8.3-soap
   - php8.3-solr
   - php8.3-sqlite3
@@ -2513,6 +2521,7 @@ php_pkg_bookworm:
   - php8.4-rrd
   - php8.4-smbclient
   - php8.4-snmp
+  - php8.4-snuffleupagus
   - php8.4-soap
   - php8.4-solr
   - php8.4-sqlite3
@@ -2607,6 +2616,7 @@ php_pkg_bookworm:
   - php8.5-rrd
   - php8.5-smbclient
   - php8.5-snmp
+  - php8.5-snuffleupagus
   - php8.5-soap
   - php8.5-solr
   - php8.5-sqlite3
@@ -2701,7 +2711,9 @@ php_pkg_bookworm:
   - php8.6-rrd
   - php8.6-smbclient
   - php8.6-snmp
+  - php8.6-snuffleupagus
   - php8.6-soap
+  - php8.6-solr
   - php8.6-sqlite3
   - php8.6-sqlsrv
   - php8.6-ssh2
@@ -2804,6 +2816,7 @@ php_pkg_bookworm:
   - php-rrd
   - php-smbclient
   - php-snmp
+  - php-snuffleupagus
   - php-soap
   - php-sodium
   - php-solr
@@ -3025,6 +3038,7 @@ php_pkg_trixie:
   - php7.0-rrd
   - php7.0-smbclient
   - php7.0-snmp
+  - php7.0-snuffleupagus
   - php7.0-soap
   - php7.0-sodium
   - php7.0-solr
@@ -3115,6 +3129,7 @@ php_pkg_trixie:
   - php7.1-rrd
   - php7.1-smbclient
   - php7.1-snmp
+  - php7.1-snuffleupagus
   - php7.1-soap
   - php7.1-sodium
   - php7.1-solr
@@ -3209,6 +3224,7 @@ php_pkg_trixie:
   - php7.2-rrd
   - php7.2-smbclient
   - php7.2-snmp
+  - php7.2-snuffleupagus
   - php7.2-soap
   - php7.2-sodium
   - php7.2-solr
@@ -3303,6 +3319,7 @@ php_pkg_trixie:
   - php7.3-rrd
   - php7.3-smbclient
   - php7.3-snmp
+  - php7.3-snuffleupagus
   - php7.3-soap
   - php7.3-solr
   - php7.3-sqlite3
@@ -3395,6 +3412,7 @@ php_pkg_trixie:
   - php7.4-rrd
   - php7.4-smbclient
   - php7.4-snmp
+  - php7.4-snuffleupagus
   - php7.4-soap
   - php7.4-solr
   - php7.4-sqlite3
@@ -3485,6 +3503,7 @@ php_pkg_trixie:
   - php8.0-rrd
   - php8.0-smbclient
   - php8.0-snmp
+  - php8.0-snuffleupagus
   - php8.0-soap
   - php8.0-solr
   - php8.0-sqlite3
@@ -3574,6 +3593,7 @@ php_pkg_trixie:
   - php8.1-rrd
   - php8.1-smbclient
   - php8.1-snmp
+  - php8.1-snuffleupagus
   - php8.1-soap
   - php8.1-solr
   - php8.1-sqlite3
@@ -3670,6 +3690,7 @@ php_pkg_trixie:
   - php8.2-rrd
   - php8.2-smbclient
   - php8.2-snmp
+  - php8.2-snuffleupagus
   - php8.2-soap
   - php8.2-solr
   - php8.2-sqlite3
@@ -3767,6 +3788,7 @@ php_pkg_trixie:
   - php8.3-rrd
   - php8.3-smbclient
   - php8.3-snmp
+  - php8.3-snuffleupagus
   - php8.3-soap
   - php8.3-solr
   - php8.3-sqlite3
@@ -3863,6 +3885,7 @@ php_pkg_trixie:
   - php8.4-rrd
   - php8.4-smbclient
   - php8.4-snmp
+  - php8.4-snuffleupagus
   - php8.4-soap
   - php8.4-solr
   - php8.4-sqlite3
@@ -3957,6 +3980,7 @@ php_pkg_trixie:
   - php8.5-rrd
   - php8.5-smbclient
   - php8.5-snmp
+  - php8.5-snuffleupagus
   - php8.5-soap
   - php8.5-solr
   - php8.5-sqlite3
@@ -4051,7 +4075,9 @@ php_pkg_trixie:
   - php8.6-rrd
   - php8.6-smbclient
   - php8.6-snmp
+  - php8.6-snuffleupagus
   - php8.6-soap
+  - php8.6-solr
   - php8.6-sqlite3
   - php8.6-sqlsrv
   - php8.6-ssh2
@@ -4152,6 +4178,7 @@ php_pkg_trixie:
   - php-rrd
   - php-smbclient
   - php-snmp
+  - php-snuffleupagus
   - php-soap
   - php-sodium
   - php-solr
@@ -4372,6 +4399,7 @@ php_pkg_jammy:
   - php7.0-rrd
   - php7.0-smbclient
   - php7.0-snmp
+  - php7.0-snuffleupagus
   - php7.0-soap
   - php7.0-sodium
   - php7.0-solr
@@ -4461,6 +4489,7 @@ php_pkg_jammy:
   - php7.1-rrd
   - php7.1-smbclient
   - php7.1-snmp
+  - php7.1-snuffleupagus
   - php7.1-soap
   - php7.1-sodium
   - php7.1-solr
@@ -4554,6 +4583,7 @@ php_pkg_jammy:
   - php7.2-rrd
   - php7.2-smbclient
   - php7.2-snmp
+  - php7.2-snuffleupagus
   - php7.2-soap
   - php7.2-sodium
   - php7.2-solr
@@ -4647,6 +4677,7 @@ php_pkg_jammy:
   - php7.3-rrd
   - php7.3-smbclient
   - php7.3-snmp
+  - php7.3-snuffleupagus
   - php7.3-soap
   - php7.3-solr
   - php7.3-sqlite3
@@ -4738,6 +4769,7 @@ php_pkg_jammy:
   - php7.4-rrd
   - php7.4-smbclient
   - php7.4-snmp
+  - php7.4-snuffleupagus
   - php7.4-soap
   - php7.4-solr
   - php7.4-sqlite3
@@ -4826,6 +4858,7 @@ php_pkg_jammy:
   - php8.0-rrd
   - php8.0-smbclient
   - php8.0-snmp
+  - php8.0-snuffleupagus
   - php8.0-soap
   - php8.0-solr
   - php8.0-sqlite3
@@ -4914,6 +4947,7 @@ php_pkg_jammy:
   - php8.1-rrd
   - php8.1-smbclient
   - php8.1-snmp
+  - php8.1-snuffleupagus
   - php8.1-soap
   - php8.1-solr
   - php8.1-sqlite3
@@ -5008,6 +5042,7 @@ php_pkg_jammy:
   - php8.2-rrd
   - php8.2-smbclient
   - php8.2-snmp
+  - php8.2-snuffleupagus
   - php8.2-soap
   - php8.2-solr
   - php8.2-sqlite3
@@ -5104,6 +5139,7 @@ php_pkg_jammy:
   - php8.3-rrd
   - php8.3-smbclient
   - php8.3-snmp
+  - php8.3-snuffleupagus
   - php8.3-soap
   - php8.3-solr
   - php8.3-sqlite3
@@ -5200,6 +5236,7 @@ php_pkg_jammy:
   - php8.4-rrd
   - php8.4-smbclient
   - php8.4-snmp
+  - php8.4-snuffleupagus
   - php8.4-soap
   - php8.4-solr
   - php8.4-sqlite3
@@ -5294,6 +5331,7 @@ php_pkg_jammy:
   - php8.5-rrd
   - php8.5-smbclient
   - php8.5-snmp
+  - php8.5-snuffleupagus
   - php8.5-soap
   - php8.5-solr
   - php8.5-sqlite3
@@ -5388,7 +5426,9 @@ php_pkg_jammy:
   - php8.6-rrd
   - php8.6-smbclient
   - php8.6-snmp
+  - php8.6-snuffleupagus
   - php8.6-soap
+  - php8.6-solr
   - php8.6-sqlite3
   - php8.6-sqlsrv
   - php8.6-ssh2
@@ -5486,6 +5526,7 @@ php_pkg_jammy:
   - php-rrd
   - php-smbclient
   - php-snmp
+  - php-snuffleupagus
   - php-soap
   - php-sodium
   - php-solr
@@ -5703,6 +5744,7 @@ php_pkg_noble:
   - php7.0-rrd
   - php7.0-smbclient
   - php7.0-snmp
+  - php7.0-snuffleupagus
   - php7.0-soap
   - php7.0-sodium
   - php7.0-solr
@@ -5792,6 +5834,7 @@ php_pkg_noble:
   - php7.1-rrd
   - php7.1-smbclient
   - php7.1-snmp
+  - php7.1-snuffleupagus
   - php7.1-soap
   - php7.1-sodium
   - php7.1-solr
@@ -5885,6 +5928,7 @@ php_pkg_noble:
   - php7.2-rrd
   - php7.2-smbclient
   - php7.2-snmp
+  - php7.2-snuffleupagus
   - php7.2-soap
   - php7.2-sodium
   - php7.2-solr
@@ -5978,6 +6022,7 @@ php_pkg_noble:
   - php7.3-rrd
   - php7.3-smbclient
   - php7.3-snmp
+  - php7.3-snuffleupagus
   - php7.3-soap
   - php7.3-solr
   - php7.3-sqlite3
@@ -6069,6 +6114,7 @@ php_pkg_noble:
   - php7.4-rrd
   - php7.4-smbclient
   - php7.4-snmp
+  - php7.4-snuffleupagus
   - php7.4-soap
   - php7.4-solr
   - php7.4-sqlite3
@@ -6157,6 +6203,7 @@ php_pkg_noble:
   - php8.0-rrd
   - php8.0-smbclient
   - php8.0-snmp
+  - php8.0-snuffleupagus
   - php8.0-soap
   - php8.0-solr
   - php8.0-sqlite3
@@ -6245,6 +6292,7 @@ php_pkg_noble:
   - php8.1-rrd
   - php8.1-smbclient
   - php8.1-snmp
+  - php8.1-snuffleupagus
   - php8.1-soap
   - php8.1-solr
   - php8.1-sqlite3
@@ -6339,6 +6387,7 @@ php_pkg_noble:
   - php8.2-rrd
   - php8.2-smbclient
   - php8.2-snmp
+  - php8.2-snuffleupagus
   - php8.2-soap
   - php8.2-solr
   - php8.2-sqlite3
@@ -6435,6 +6484,7 @@ php_pkg_noble:
   - php8.3-rrd
   - php8.3-smbclient
   - php8.3-snmp
+  - php8.3-snuffleupagus
   - php8.3-soap
   - php8.3-solr
   - php8.3-sqlite3
@@ -6531,6 +6581,7 @@ php_pkg_noble:
   - php8.4-rrd
   - php8.4-smbclient
   - php8.4-snmp
+  - php8.4-snuffleupagus
   - php8.4-soap
   - php8.4-solr
   - php8.4-sqlite3
@@ -6625,6 +6676,7 @@ php_pkg_noble:
   - php8.5-rrd
   - php8.5-smbclient
   - php8.5-snmp
+  - php8.5-snuffleupagus
   - php8.5-soap
   - php8.5-solr
   - php8.5-sqlite3
@@ -6719,7 +6771,9 @@ php_pkg_noble:
   - php8.6-rrd
   - php8.6-smbclient
   - php8.6-snmp
+  - php8.6-snuffleupagus
   - php8.6-soap
+  - php8.6-solr
   - php8.6-sqlite3
   - php8.6-sqlsrv
   - php8.6-ssh2
@@ -6817,6 +6871,7 @@ php_pkg_noble:
   - php-rrd
   - php-smbclient
   - php-snmp
+  - php-snuffleupagus
   - php-soap
   - php-sodium
   - php-solr
@@ -7029,6 +7084,7 @@ php_pkg_resolute:
   - php7.0-rrd
   - php7.0-smbclient
   - php7.0-snmp
+  - php7.0-snuffleupagus
   - php7.0-soap
   - php7.0-sodium
   - php7.0-solr
@@ -7117,6 +7173,7 @@ php_pkg_resolute:
   - php7.1-rrd
   - php7.1-smbclient
   - php7.1-snmp
+  - php7.1-snuffleupagus
   - php7.1-soap
   - php7.1-sodium
   - php7.1-solr
@@ -7209,6 +7266,7 @@ php_pkg_resolute:
   - php7.2-rrd
   - php7.2-smbclient
   - php7.2-snmp
+  - php7.2-snuffleupagus
   - php7.2-soap
   - php7.2-sodium
   - php7.2-solr
@@ -7301,6 +7359,7 @@ php_pkg_resolute:
   - php7.3-rrd
   - php7.3-smbclient
   - php7.3-snmp
+  - php7.3-snuffleupagus
   - php7.3-soap
   - php7.3-solr
   - php7.3-sqlite3
@@ -7391,6 +7450,7 @@ php_pkg_resolute:
   - php7.4-rrd
   - php7.4-smbclient
   - php7.4-snmp
+  - php7.4-snuffleupagus
   - php7.4-soap
   - php7.4-solr
   - php7.4-sqlite3
@@ -7479,6 +7539,7 @@ php_pkg_resolute:
   - php8.0-rrd
   - php8.0-smbclient
   - php8.0-snmp
+  - php8.0-snuffleupagus
   - php8.0-soap
   - php8.0-solr
   - php8.0-sqlite3
@@ -7567,6 +7628,7 @@ php_pkg_resolute:
   - php8.1-rrd
   - php8.1-smbclient
   - php8.1-snmp
+  - php8.1-snuffleupagus
   - php8.1-soap
   - php8.1-solr
   - php8.1-sqlite3
@@ -7661,6 +7723,7 @@ php_pkg_resolute:
   - php8.2-rrd
   - php8.2-smbclient
   - php8.2-snmp
+  - php8.2-snuffleupagus
   - php8.2-soap
   - php8.2-solr
   - php8.2-sqlite3
@@ -7757,6 +7820,7 @@ php_pkg_resolute:
   - php8.3-rrd
   - php8.3-smbclient
   - php8.3-snmp
+  - php8.3-snuffleupagus
   - php8.3-soap
   - php8.3-solr
   - php8.3-sqlite3
@@ -7853,6 +7917,7 @@ php_pkg_resolute:
   - php8.4-rrd
   - php8.4-smbclient
   - php8.4-snmp
+  - php8.4-snuffleupagus
   - php8.4-soap
   - php8.4-solr
   - php8.4-sqlite3
@@ -7947,6 +8012,7 @@ php_pkg_resolute:
   - php8.5-rrd
   - php8.5-smbclient
   - php8.5-snmp
+  - php8.5-snuffleupagus
   - php8.5-soap
   - php8.5-solr
   - php8.5-sqlite3
@@ -8041,7 +8107,9 @@ php_pkg_resolute:
   - php8.6-rrd
   - php8.6-smbclient
   - php8.6-snmp
+  - php8.6-snuffleupagus
   - php8.6-soap
+  - php8.6-solr
   - php8.6-sqlite3
   - php8.6-sqlsrv
   - php8.6-ssh2
@@ -8139,6 +8207,7 @@ php_pkg_resolute:
   - php-rrd
   - php-smbclient
   - php-snmp
+  - php-snuffleupagus
   - php-soap
   - php-sodium
   - php-solr
