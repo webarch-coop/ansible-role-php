@@ -31,7 +31,7 @@ repos:
           - templates
   # https://github.com/jackdewinter/pymarkdown/releases
   - repo: https://github.com/jackdewinter/pymarkdown.git
-    rev: v0.9.42
+    rev: v0.9.43
     hooks:
       - id: pymarkdown
         name: Markdown Lint
@@ -48,7 +48,7 @@ repos:
         language_version: python3
         additional_dependencies:
           # https://pypi.org/project/ansible/
-          - ansible==15.0.0
+          - ansible==15.1.0
          # https://github.com/kellyjonbrazil/jc/releases
           - jc==1.26.3
           # https://github.com/jmespath/jmespath.py/tags

@@ -1,0 +1,48 @@
+# Copyright 2019-2026 Chris Croome
+#
+# This file is part of the Webarchitects PHP Ansible role.
+#
+# The Webarchitects PHP Ansible role is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# The Webarchitects PHP Ansible role is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License along with the Webarchitects PHP Ansible role. If not, see <https://www.gnu.org/licenses/>.
+---
+- name: PHP-FPM checks
+  block:
+
+    - name: "Check -tt output for {{ php_fpm_bin }}"
+      ansible.builtin.command:
+        cmd: "{{ php_fpm_bin }} -tt"
+      check_mode: false
+      changed_when: false
+      register: php_fpm_tt_stderr
+
+    - name: Debug php_fpm_tt_stderr
+      ansible.builtin.debug:
+        var: php_fpm_tt_stderr
+        # verbosity: "{% if ansible_check_mode | bool or ansible_diff_mode | bool %}1{% else %}2{% endif %}"
+      tags:
+        - debug
+
+    - name: "Set a fact for the -tt output for {{ php_fpm_bin }}"
+      ansible.builtin.set_fact:
+        php_fpm_tt:
+          key: "{{ php_fpm_ver }}"
+          value: "{{ php_fpm_tt_stderr.stderr | community.general.jc('php-fpm') }}"
+      vars:
+        php_fpm_ver: "{{ php_fpm_bin | ansible.builtin.regex_search('[0-9][.][0-9]$') }}"
+
+    - name: Debug php_fpm_tt
+      ansible.builtin.debug:
+        var: php_fpm_tt
+        # verbosity: "{% if ansible_check_mode | bool or ansible_diff_mode | bool %}1{% else %}2{% endif %}"
+      tags:
+        - debug
+
+  tags:
+    - php
+    - php_cfg
+    - php_conf
+    - php_mods
+...
